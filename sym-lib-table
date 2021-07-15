@@ -1,0 +1,4 @@
+(sym_lib_table
+  (lib (name "RP2040_minimal-cache")(type "Legacy")(uri "${KIPRJMOD}/libs/RP2040_minimal-cache.lib")(options "")(descr ""))
+  (lib (name "SamacSys_Parts")(type "Legacy")(uri "/Users/nathanrignall/Documents/KiCad/KiCadLib/SamacSys_Parts.lib")(options "")(descr ""))
+)

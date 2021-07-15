@@ -1,0 +1,3284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/nathanrignall/Documents/KiCad/PicoBFC/PicoBFC.kicad_sch</source>
+    <date>2024 October 21, Monday 22:44:01</date>
+    <tool>Eeschema 7.0.7</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>PicoBFC.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">LMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060c2218d</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">LMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060c20d46</tstamps>
+    </comp>
+    <comp ref="C3">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C412451</field>
+        <field name="PN">JMK105BJ105KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="JMK105BJ105KVHF"/>
+      <property name="LCSC" value="C412451"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060c23309</tstamps>
+    </comp>
+    <comp ref="C4">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">LMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060c1ee86</tstamps>
+    </comp>
+    <comp ref="C5">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C412451</field>
+        <field name="PN">JMK105BJ105KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="JMK105BJ105KVHF"/>
+      <property name="LCSC" value="C412451"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060c34d37</tstamps>
+    </comp>
+    <comp ref="C6">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">LMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060c1f8fa</tstamps>
+    </comp>
+    <comp ref="C7">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">LMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060c1fb06</tstamps>
+    </comp>
+    <comp ref="C8">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">LMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060c1fd99</tstamps>
+    </comp>
+    <comp ref="C9">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">LMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060c202f2</tstamps>
+    </comp>
+    <comp ref="C10">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">LMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060c207a0</tstamps>
+    </comp>
+    <comp ref="C11">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">LMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060c209e6</tstamps>
+    </comp>
+    <comp ref="C12">
+      <value>10u</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C268025</field>
+        <field name="PN">LMK212ABJ106KGHT</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK212ABJ106KGHT"/>
+      <property name="LCSC" value="C268025"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060ce0e1c</tstamps>
+    </comp>
+    <comp ref="C101">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">TMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="TMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000061d63065</tstamps>
+    </comp>
+    <comp ref="C102">
+      <value>10u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="LCSC">C3886342</field>
+        <field name="PN">TMJ316BB7106KLHT‎</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="TMJ316BB7106KLHT‎"/>
+      <property name="LCSC" value="C3886342"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>42764708-c97d-4a4a-9779-5288ca61a64c</tstamps>
+    </comp>
+    <comp ref="C103">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">TMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="TMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000061e2a824</tstamps>
+    </comp>
+    <comp ref="C104">
+      <value>22u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="LCSC">C650976</field>
+        <field name="PN">LMK316ABJ226KLHT‎</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK316ABJ226KLHT‎"/>
+      <property name="LCSC" value="C650976"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000061fe9472</tstamps>
+    </comp>
+    <comp ref="C105">
+      <value>22u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="LCSC">C650976</field>
+        <field name="PN">LMK316ABJ226KLHT‎</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK316ABJ226KLHT‎"/>
+      <property name="LCSC" value="C650976"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000061fe9bdc</tstamps>
+    </comp>
+    <comp ref="C201">
+      <value>10u</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C268025</field>
+        <field name="PN">LMK212ABJ106KGHT</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK212ABJ106KGHT"/>
+      <property name="LCSC" value="C268025"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060c049be</tstamps>
+    </comp>
+    <comp ref="C202">
+      <value>10u</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="LCSC">C268025</field>
+        <field name="PN">LMK212ABJ106KGHT</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK212ABJ106KGHT"/>
+      <property name="LCSC" value="C268025"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060c04f4e</tstamps>
+    </comp>
+    <comp ref="C501">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">LMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000620b1b1d</tstamps>
+    </comp>
+    <comp ref="C801">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">LMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2715e8a2-d215-4ed1-bcbe-3c6774416efb</tstamps>
+    </comp>
+    <comp ref="C901">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">LMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d10b2e10-4417-4e44-94b1-b14149f75c61</tstamps>
+    </comp>
+    <comp ref="C1001">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">LMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>274f11c3-feb7-40b3-bcfe-836a30d0d5f0</tstamps>
+    </comp>
+    <comp ref="C1002">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">LMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6801f679-aba3-4530-b6aa-16ce53c3d1f4</tstamps>
+    </comp>
+    <comp ref="C1101">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">LMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d625b2bc-4542-46e3-8740-630e74497b10</tstamps>
+    </comp>
+    <comp ref="C1201">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">LMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fa38eb8c-7cee-42ce-8681-ead0c1fd60ca</tstamps>
+    </comp>
+    <comp ref="C1202">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">LMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b224010b-5f27-4110-89c3-1ba41bc928f3</tstamps>
+    </comp>
+    <comp ref="C1301">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">LMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1f8155c1-9817-431e-8d63-61a5cba9ba67</tstamps>
+    </comp>
+    <comp ref="C1302">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">LMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="LMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>55896ddd-84bb-4987-afc4-aace90cd9152</tstamps>
+    </comp>
+    <comp ref="C1501">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C385888</field>
+        <field name="PN">TMK105B7104KVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="TMK105B7104KVHF"/>
+      <property name="LCSC" value="C385888"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fe05363e-b689-4212-87da-fd262a8b3686</tstamps>
+    </comp>
+    <comp ref="C1701">
+      <value>27p</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C3865698</field>
+        <field name="PN">UMK105CH270JVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="UMK105CH270JVHF"/>
+      <property name="LCSC" value="C3865698"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>368f1dbe-a87f-488e-8e61-bfc8c72dddae</tstamps>
+    </comp>
+    <comp ref="C1702">
+      <value>27p</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C3865698</field>
+        <field name="PN">UMK105CH270JVHF</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="PN" value="UMK105CH270JVHF"/>
+      <property name="LCSC" value="C3865698"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Unpolarized capacitor"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1370bfbe-c255-48b3-89c7-c73119997689</tstamps>
+    </comp>
+    <comp ref="D111">
+      <value>LED</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C5197644</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="LCSC" value="C5197644"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Light emitting diode"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060d51997</tstamps>
+    </comp>
+    <comp ref="D201">
+      <value>MBR130T1G</value>
+      <footprint>SamacSys_Parts:SOD3716X135N</footprint>
+      <datasheet>http://www.onsemi.com/pub/Collateral/MBR130T1-D.PDF</datasheet>
+      <fields>
+        <field name="Arrow Part Number">MBR130T1G</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/mbr130t1g/on-semiconductor?region=nac</field>
+        <field name="Height">1.35</field>
+        <field name="LCSC">C82461</field>
+        <field name="Manufacturer_Name">ON Semiconductor</field>
+        <field name="Manufacturer_Part_Number">MBR130T1G</field>
+        <field name="Mouser Part Number">863-MBR130T1G</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/onsemi/MBR130T1G?qs=3JMERSakebo%252BJOSYnNXaYQ%3D%3D</field>
+        <field name="PN">MBR130T1G‎</field>
+      </fields>
+      <libsource lib="SamacSys_Parts" part="MBR130T1G" description=""/>
+      <property name="Description" value=""/>
+      <property name="Height" value="1.35"/>
+      <property name="Manufacturer_Name" value="ON Semiconductor"/>
+      <property name="Manufacturer_Part_Number" value="MBR130T1G"/>
+      <property name="Mouser Part Number" value="863-MBR130T1G"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/onsemi/MBR130T1G?qs=3JMERSakebo%252BJOSYnNXaYQ%3D%3D"/>
+      <property name="Arrow Part Number" value="MBR130T1G"/>
+      <property name="Arrow Price/Stock" value="https://www.arrow.com/en/products/mbr130t1g/on-semiconductor?region=nac"/>
+      <property name="PN" value="MBR130T1G‎"/>
+      <property name="LCSC" value="C82461"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3e597bb9-42a9-4c34-acab-73522aae0c64</tstamps>
+    </comp>
+    <comp ref="D501">
+      <value>WS2812</value>
+      <footprint>LED_SMD:LED_WS2812_PLCC6_5.0x5.0mm_P1.6mm</footprint>
+      <datasheet>https://cdn-shop.adafruit.com/datasheets/WS2812.pdf</datasheet>
+      <fields>
+        <field name="LCSC">C7471529</field>
+        <field name="PN">COM-11821</field>
+      </fields>
+      <libsource lib="LED" part="WS2812" description="RGB LED with integrated controller"/>
+      <property name="PN" value="COM-11821"/>
+      <property name="LCSC" value="C7471529"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="RGB LED with integrated controller"/>
+      <property name="ki_keywords" value="RGB LED NeoPixel addressable"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000061e4bc51</tstamps>
+    </comp>
+    <comp ref="D1601">
+      <value>LED</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C3030991</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="LCSC" value="C3030991"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Light emitting diode"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060d3f036</tstamps>
+    </comp>
+    <comp ref="F101">
+      <value>2A</value>
+      <footprint>Fuse:Fuse_1206_3216Metric</footprint>
+      <fields>
+        <field name="LCSC">C3161095</field>
+        <field name="PN">MFU1206FF02000P100‎</field>
+      </fields>
+      <libsource lib="Device" part="Fuse" description="Fuse"/>
+      <property name="PN" value="MFU1206FF02000P100‎"/>
+      <property name="LCSC" value="C3161095"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Fuse"/>
+      <property name="ki_keywords" value="fuse"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000061d5ad80</tstamps>
+    </comp>
+    <comp ref="F401">
+      <value>Fuse</value>
+      <footprint>Fuse:Fuse_1206_3216Metric</footprint>
+      <fields>
+        <field name="LCSC">C3163458</field>
+        <field name="PN">C1Q 4‎</field>
+      </fields>
+      <libsource lib="Device" part="Fuse" description="Fuse"/>
+      <property name="PN" value="C1Q 4‎"/>
+      <property name="LCSC" value="C3163458"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Fuse"/>
+      <property name="ki_keywords" value="fuse"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>41d091a0-9e94-4431-b9b3-9b8e5dff4df6</tstamps>
+    </comp>
+    <comp ref="F411">
+      <value>Fuse</value>
+      <footprint>Fuse:Fuse_1206_3216Metric</footprint>
+      <fields>
+        <field name="LCSC">C3163458</field>
+        <field name="PN">C1Q 4‎</field>
+      </fields>
+      <libsource lib="Device" part="Fuse" description="Fuse"/>
+      <property name="PN" value="C1Q 4‎"/>
+      <property name="LCSC" value="C3163458"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Fuse"/>
+      <property name="ki_keywords" value="fuse"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>224edce9-e153-468c-bae3-bb7e98b0ca27</tstamps>
+    </comp>
+    <comp ref="H1">
+      <value>MountingHole</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3_ISO7380_Pad</footprint>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Mounting Hole without connection"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>452599b8-b271-4b57-9bf8-31e9d28ec2ab</tstamps>
+    </comp>
+    <comp ref="H2">
+      <value>MountingHole</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3_ISO7380_Pad</footprint>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Mounting Hole without connection"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4b844278-2e33-4f0e-8678-e408d72407d5</tstamps>
+    </comp>
+    <comp ref="H3">
+      <value>MountingHole</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3_ISO7380_Pad</footprint>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Mounting Hole without connection"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1bf48f7c-946a-43e3-bd2b-c5283557a1dc</tstamps>
+    </comp>
+    <comp ref="H4">
+      <value>MountingHole</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3_ISO7380_Pad</footprint>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Mounting Hole without connection"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7a9a0c3b-b71a-4823-9dc7-1fafc77e4789</tstamps>
+    </comp>
+    <comp ref="IC101">
+      <value>AP62200WU-7</value>
+      <footprint>SamacSys_Parts:SOT95P280X100-6N</footprint>
+      <datasheet>https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/8773719cd56c9c8fb48ffd720a0376ce.pdf</datasheet>
+      <fields>
+        <field name="Arrow Part Number">AP62200WU-7</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/ap62200wu-7/diodes-incorporated?region=nac</field>
+        <field name="Description">Switching Voltage Regulators DCDC Conv HV Buck TSOT26 T&amp;R 3K</field>
+        <field name="Height">1</field>
+        <field name="LCSC">C1323282</field>
+        <field name="Manufacturer_Name">Diodes Inc.</field>
+        <field name="Manufacturer_Part_Number">AP62200WU-7</field>
+        <field name="Mouser Part Number">621-AP62200WU-7</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/AP62200WU-7?qs=P1JMDcb91o6Lrrt3Idazjw%3D%3D</field>
+        <field name="PN">AP62200WU-7‎</field>
+      </fields>
+      <libsource lib="SamacSys_Parts" part="AP62200WU-7" description="Switching Voltage Regulators DCDC Conv HV Buck TSOT26 T&amp;R 3K"/>
+      <property name="Description" value="Switching Voltage Regulators DCDC Conv HV Buck TSOT26 T&amp;R 3K"/>
+      <property name="Height" value="1"/>
+      <property name="Manufacturer_Name" value="Diodes Inc."/>
+      <property name="Manufacturer_Part_Number" value="AP62200WU-7"/>
+      <property name="Mouser Part Number" value="621-AP62200WU-7"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/AP62200WU-7?qs=P1JMDcb91o6Lrrt3Idazjw%3D%3D"/>
+      <property name="Arrow Part Number" value="AP62200WU-7"/>
+      <property name="Arrow Price/Stock" value="https://www.arrow.com/en/products/ap62200wu-7/diodes-incorporated?region=nac"/>
+      <property name="PN" value="AP62200WU-7‎"/>
+      <property name="LCSC" value="C1323282"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Switching Voltage Regulators DCDC Conv HV Buck TSOT26 T&amp;R 3K"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>703d89c5-d7b4-4ea1-a323-776fe4facf3b</tstamps>
+    </comp>
+    <comp ref="IC301">
+      <value>DRTR5V0U4LP16-7</value>
+      <footprint>SamacSys_Parts:SON50P161X161X60-7N</footprint>
+      <datasheet>https://www.mouser.com/datasheet/2/115/DRTR5V0U4LP16-892531.pdf</datasheet>
+      <fields>
+        <field name="Arrow Part Number">DRTR5V0U4LP16-7</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/drtr5v0u4lp16-7/diodes-incorporated</field>
+        <field name="Description">ESD Suppressors / TVS Diodes</field>
+        <field name="Height">0.605</field>
+        <field name="LCSC">C526589</field>
+        <field name="Manufacturer_Name">Diodes Inc.</field>
+        <field name="Manufacturer_Part_Number">DRTR5V0U4LP16-7</field>
+        <field name="Mouser Part Number">621-DRTR5V0U4LP16-7</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/DRTR5V0U4LP16-7?qs=j1jvDfvplqI1Qt9b3%2FO62g%3D%3D</field>
+        <field name="PN">DRTR5V0U4LP16-7‎</field>
+      </fields>
+      <libsource lib="SamacSys_Parts" part="DRTR5V0U4LP16-7" description="ESD Suppressors / TVS Diodes"/>
+      <property name="Description" value="ESD Suppressors / TVS Diodes"/>
+      <property name="Height" value="0.605"/>
+      <property name="Manufacturer_Name" value="Diodes Inc."/>
+      <property name="Manufacturer_Part_Number" value="DRTR5V0U4LP16-7"/>
+      <property name="Mouser Part Number" value="621-DRTR5V0U4LP16-7"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/DRTR5V0U4LP16-7?qs=j1jvDfvplqI1Qt9b3%2FO62g%3D%3D"/>
+      <property name="Arrow Part Number" value="DRTR5V0U4LP16-7"/>
+      <property name="Arrow Price/Stock" value="https://www.arrow.com/en/products/drtr5v0u4lp16-7/diodes-incorporated"/>
+      <property name="PN" value="DRTR5V0U4LP16-7‎"/>
+      <property name="LCSC" value="C526589"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="ESD Suppressors / TVS Diodes"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9379cf8d-c302-4741-9bca-08166575ad37</tstamps>
+    </comp>
+    <comp ref="IC801">
+      <value>W25Q128JVPIM</value>
+      <footprint>SamacSys_Parts:SON127P600X500X80-9N-D</footprint>
+      <datasheet>http://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf</datasheet>
+      <fields>
+        <field name="Arrow Part Number">W25Q128JVPIM</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/w25q128jvpim/winbond-electronics?region=nac</field>
+        <field name="Description">NOR Flash Serial (SPI, Dual SPI, Quad SPI) 3V/3.3V 128M-bit 16M x 8 6ns 8-Pin WSON EP T/R/Tray/Tube</field>
+        <field name="Height">0.8</field>
+        <field name="LCSC">C2641199</field>
+        <field name="Manufacturer_Name">Winbond</field>
+        <field name="Manufacturer_Part_Number">W25Q128JVPIM</field>
+        <field name="Mouser Part Number">454-W25Q128JVPIM</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Winbond/W25Q128JVPIM?qs=qSfuJ%252Bfl%2Fd62hi5N%252Bd7%252B%252BA%3D%3D</field>
+        <field name="PN">W25Q128JVPIM</field>
+      </fields>
+      <libsource lib="SamacSys_Parts" part="W25Q128JVPIM" description="NOR Flash Serial (SPI, Dual SPI, Quad SPI) 3V/3.3V 128M-bit 16M x 8 6ns 8-Pin WSON EP T/R/Tray/Tube"/>
+      <property name="Description" value="NOR Flash Serial (SPI, Dual SPI, Quad SPI) 3V/3.3V 128M-bit 16M x 8 6ns 8-Pin WSON EP T/R/Tray/Tube"/>
+      <property name="Height" value="0.8"/>
+      <property name="Manufacturer_Name" value="Winbond"/>
+      <property name="Manufacturer_Part_Number" value="W25Q128JVPIM"/>
+      <property name="Mouser Part Number" value="454-W25Q128JVPIM"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/Winbond/W25Q128JVPIM?qs=qSfuJ%252Bfl%2Fd62hi5N%252Bd7%252B%252BA%3D%3D"/>
+      <property name="Arrow Part Number" value="W25Q128JVPIM"/>
+      <property name="Arrow Price/Stock" value="https://www.arrow.com/en/products/w25q128jvpim/winbond-electronics?region=nac"/>
+      <property name="PN" value="W25Q128JVPIM"/>
+      <property name="LCSC" value="C2641199"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="NOR Flash Serial (SPI, Dual SPI, Quad SPI) 3V/3.3V 128M-bit 16M x 8 6ns 8-Pin WSON EP T/R/Tray/Tube"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8557ded0-1837-4460-86e6-692dbe3561f1</tstamps>
+    </comp>
+    <comp ref="IC901">
+      <value>W25Q128JVPIM</value>
+      <footprint>SamacSys_Parts:SON127P600X500X80-9N-D</footprint>
+      <datasheet>http://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf</datasheet>
+      <fields>
+        <field name="Arrow Part Number">W25Q128JVPIM</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/w25q128jvpim/winbond-electronics?region=nac</field>
+        <field name="Description">NOR Flash Serial (SPI, Dual SPI, Quad SPI) 3V/3.3V 128M-bit 16M x 8 6ns 8-Pin WSON EP T/R/Tray/Tube</field>
+        <field name="Height">0.8</field>
+        <field name="LCSC">C2641199</field>
+        <field name="Manufacturer_Name">Winbond</field>
+        <field name="Manufacturer_Part_Number">W25Q128JVPIM</field>
+        <field name="Mouser Part Number">454-W25Q128JVPIM</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Winbond/W25Q128JVPIM?qs=qSfuJ%252Bfl%2Fd62hi5N%252Bd7%252B%252BA%3D%3D</field>
+        <field name="PN">W25Q128JVPIM</field>
+      </fields>
+      <libsource lib="SamacSys_Parts" part="W25Q128JVPIM" description="NOR Flash Serial (SPI, Dual SPI, Quad SPI) 3V/3.3V 128M-bit 16M x 8 6ns 8-Pin WSON EP T/R/Tray/Tube"/>
+      <property name="Description" value="NOR Flash Serial (SPI, Dual SPI, Quad SPI) 3V/3.3V 128M-bit 16M x 8 6ns 8-Pin WSON EP T/R/Tray/Tube"/>
+      <property name="Height" value="0.8"/>
+      <property name="Manufacturer_Name" value="Winbond"/>
+      <property name="Manufacturer_Part_Number" value="W25Q128JVPIM"/>
+      <property name="Mouser Part Number" value="454-W25Q128JVPIM"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/Winbond/W25Q128JVPIM?qs=qSfuJ%252Bfl%2Fd62hi5N%252Bd7%252B%252BA%3D%3D"/>
+      <property name="Arrow Part Number" value="W25Q128JVPIM"/>
+      <property name="Arrow Price/Stock" value="https://www.arrow.com/en/products/w25q128jvpim/winbond-electronics?region=nac"/>
+      <property name="PN" value="W25Q128JVPIM"/>
+      <property name="LCSC" value="C2641199"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="NOR Flash Serial (SPI, Dual SPI, Quad SPI) 3V/3.3V 128M-bit 16M x 8 6ns 8-Pin WSON EP T/R/Tray/Tube"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0b2b3196-af3e-444b-9432-f92a31555339</tstamps>
+    </comp>
+    <comp ref="IC1001">
+      <value>BMM150</value>
+      <footprint>SamacSys_Parts:BMM150</footprint>
+      <datasheet>https://www.arrow.com/en/products/bmm150/bosch</datasheet>
+      <fields>
+        <field name="Arrow Part Number">BMM150</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/bmm150/bosch</field>
+        <field name="Description">Board Mount Hall Effect / Magnetic Sensors 3-Axis 1.56x1.56mm WLCSP-12 Geomagnetic</field>
+        <field name="Height">0.6</field>
+        <field name="LCSC">C171681</field>
+        <field name="Manufacturer_Name">Bosch Sensortec</field>
+        <field name="Manufacturer_Part_Number">BMM150</field>
+        <field name="Mouser Part Number">262-BMM150</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Bosch-Sensortec/BMM150?qs=d72FGnIDsgTOmKpCEe6mYw%3D%3D</field>
+        <field name="PN">BMM150</field>
+      </fields>
+      <libsource lib="SamacSys_Parts" part="BMM150" description="Board Mount Hall Effect / Magnetic Sensors 3-Axis 1.56x1.56mm WLCSP-12 Geomagnetic"/>
+      <property name="Description" value="Board Mount Hall Effect / Magnetic Sensors 3-Axis 1.56x1.56mm WLCSP-12 Geomagnetic"/>
+      <property name="Height" value="0.6"/>
+      <property name="Manufacturer_Name" value="Bosch Sensortec"/>
+      <property name="Manufacturer_Part_Number" value="BMM150"/>
+      <property name="Mouser Part Number" value="262-BMM150"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/Bosch-Sensortec/BMM150?qs=d72FGnIDsgTOmKpCEe6mYw%3D%3D"/>
+      <property name="Arrow Part Number" value="BMM150"/>
+      <property name="Arrow Price/Stock" value="https://www.arrow.com/en/products/bmm150/bosch"/>
+      <property name="PN" value="BMM150"/>
+      <property name="LCSC" value="C171681"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Board Mount Hall Effect / Magnetic Sensors 3-Axis 1.56x1.56mm WLCSP-12 Geomagnetic"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0ceb512a-d4ec-4891-8a70-1d05356e6b76</tstamps>
+    </comp>
+    <comp ref="IC1201">
+      <value>BMP384</value>
+      <footprint>SamacSys_Parts:BMP384</footprint>
+      <datasheet>https://www.mouser.in/datasheet/2/783/bst_bmp384_ds003-1954011.pdf</datasheet>
+      <fields>
+        <field name="Description">Board Mount Pressure Sensors Absolute Pressure Sensor</field>
+        <field name="Height">1</field>
+        <field name="LCSC">C9900010680</field>
+        <field name="Manufacturer_Name">Bosch Sensortec</field>
+        <field name="Manufacturer_Part_Number">BMP384</field>
+        <field name="Mouser Part Number">262-BMP384</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Bosch-Sensortec/BMP384?qs=IS%252B4QmGtzzqB3KCclqIEVQ%3D%3D</field>
+        <field name="PN">BMP384</field>
+      </fields>
+      <libsource lib="SamacSys_Parts" part="BMP384" description="Board Mount Pressure Sensors Absolute Pressure Sensor"/>
+      <property name="Description" value="Board Mount Pressure Sensors Absolute Pressure Sensor"/>
+      <property name="Height" value="1"/>
+      <property name="Manufacturer_Name" value="Bosch Sensortec"/>
+      <property name="Manufacturer_Part_Number" value="BMP384"/>
+      <property name="Mouser Part Number" value="262-BMP384"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/Bosch-Sensortec/BMP384?qs=IS%252B4QmGtzzqB3KCclqIEVQ%3D%3D"/>
+      <property name="Arrow Part Number" value=""/>
+      <property name="Arrow Price/Stock" value=""/>
+      <property name="PN" value="BMP384"/>
+      <property name="LCSC" value="C9900010680"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Board Mount Pressure Sensors Absolute Pressure Sensor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eab60c9b-0a38-47aa-9a50-87a4429a5c08</tstamps>
+    </comp>
+    <comp ref="IC1301">
+      <value>BMI160</value>
+      <footprint>SamacSys_Parts:PQFN50P300X250X88-14N</footprint>
+      <datasheet>https://datasheet.datasheetarchive.com/originals/distributors/DKDS41/DSANUWW0031095.pdf</datasheet>
+      <fields>
+        <field name="Arrow Part Number">BMI160</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/bmi160/bosch</field>
+        <field name="Description">IMUs - Inertial Measurement Units 6-Axis 950uA</field>
+        <field name="Height">0.88</field>
+        <field name="LCSC">C94021</field>
+        <field name="Manufacturer_Name">Bosch Sensortec</field>
+        <field name="Manufacturer_Part_Number">BMI160</field>
+        <field name="Mouser Part Number">262-BMI160</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Bosch-Sensortec/BMI160?qs=Lj1LZLjqIN1DEsUDgjehlg%3D%3D</field>
+        <field name="PN">BMI160</field>
+      </fields>
+      <libsource lib="SamacSys_Parts" part="BMI160" description="IMUs - Inertial Measurement Units 6-Axis 950uA"/>
+      <property name="Description" value="IMUs - Inertial Measurement Units 6-Axis 950uA"/>
+      <property name="Height" value="0.88"/>
+      <property name="Manufacturer_Name" value="Bosch Sensortec"/>
+      <property name="Manufacturer_Part_Number" value="BMI160"/>
+      <property name="Mouser Part Number" value="262-BMI160"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/Bosch-Sensortec/BMI160?qs=Lj1LZLjqIN1DEsUDgjehlg%3D%3D"/>
+      <property name="Arrow Part Number" value="BMI160"/>
+      <property name="Arrow Price/Stock" value="https://www.arrow.com/en/products/bmi160/bosch"/>
+      <property name="PN" value="BMI160"/>
+      <property name="LCSC" value="C94021"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="IMUs - Inertial Measurement Units 6-Axis 950uA"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6fe3416d-8af8-4a7a-9bd2-0947f06ec8ef</tstamps>
+    </comp>
+    <comp ref="IC1501">
+      <value>DRV8220DSGR</value>
+      <footprint>SamacSys_Parts:SON50P200X200X80-9N</footprint>
+      <datasheet>https://www.ti.com/lit/gpn/drv8220</datasheet>
+      <fields>
+        <field name="Description">DRV8220DSGR</field>
+        <field name="Height">0.8</field>
+        <field name="LCSC">C3681269</field>
+        <field name="Manufacturer_Name">Texas Instruments</field>
+        <field name="Manufacturer_Part_Number">DRV8220DSGR</field>
+        <field name="Mouser Part Number">595-DRV8220DSGR</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Texas-Instruments/DRV8220DSGR?qs=A6eO%252BMLsxmR1BpX9iMystg%3D%3D</field>
+        <field name="PN">DRV8220DSGR‎</field>
+      </fields>
+      <libsource lib="SamacSys_Parts" part="DRV8220DSGR" description="DRV8220DSGR"/>
+      <property name="Description" value="DRV8220DSGR"/>
+      <property name="Height" value="0.8"/>
+      <property name="Mouser Part Number" value="595-DRV8220DSGR"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/Texas-Instruments/DRV8220DSGR?qs=A6eO%252BMLsxmR1BpX9iMystg%3D%3D"/>
+      <property name="Manufacturer_Name" value="Texas Instruments"/>
+      <property name="Manufacturer_Part_Number" value="DRV8220DSGR"/>
+      <property name="PN" value="DRV8220DSGR‎"/>
+      <property name="LCSC" value="C3681269"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="DRV8220DSGR"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>98a3ddce-6cae-4634-9d54-0b528c5943c8</tstamps>
+    </comp>
+    <comp ref="J101">
+      <value>Conn_01x02</value>
+      <footprint>TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal</footprint>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="ki_keywords" value="connector"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>161d46c2-0a68-4677-85f4-af98617c357e</tstamps>
+    </comp>
+    <comp ref="J301">
+      <value>USB_B_Micro</value>
+      <footprint>Connector_USB:USB_Micro-B_Amphenol_10103594-0001LF_Horizontal</footprint>
+      <fields>
+        <field name="LCSC">C428495</field>
+        <field name="PN">10103594-0001LF</field>
+      </fields>
+      <libsource lib="Connector" part="USB_B_Micro" description="USB Micro Type B connector"/>
+      <property name="PN" value="10103594-0001LF"/>
+      <property name="LCSC" value="C428495"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="USB Micro Type B connector"/>
+      <property name="ki_keywords" value="connector USB micro"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060c03bee</tstamps>
+    </comp>
+    <comp ref="J401">
+      <value>Conn_01x02</value>
+      <footprint>TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal</footprint>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="ki_keywords" value="connector"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>543031ed-62e2-445d-91c7-773d30ef3ba1</tstamps>
+    </comp>
+    <comp ref="J411">
+      <value>Conn_01x02</value>
+      <footprint>TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal</footprint>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="ki_keywords" value="connector"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>84df3a31-f889-41d5-bbb4-174e187df78d</tstamps>
+    </comp>
+    <comp ref="J901">
+      <value>Conn_01x02</value>
+      <footprint>Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical</footprint>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="ki_keywords" value="connector"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d55a570d-b321-4bd5-9487-3a1d6051114e</tstamps>
+    </comp>
+    <comp ref="J1101">
+      <value>104031-0811</value>
+      <footprint>SamacSys_Parts:1040310811</footprint>
+      <datasheet>http://www.molex.com/webdocs/datasheets/pdf/en-us/1040310811_MEMORY_CARD_SOCKET.pdf</datasheet>
+      <fields>
+        <field name="Description">microSD 1.10mm SMT push-pull memory card microSD 1.10mm SMT push-pull memory card</field>
+        <field name="LCSC">C585350</field>
+        <field name="Manufacturer_Name">Molex</field>
+        <field name="Manufacturer_Part_Number">104031-0811</field>
+        <field name="Mouser Part Number">538-104031-0811</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Molex/104031-0811?qs=udsGRKD4nA3Tvy7wqky%252BuA%3D%3D</field>
+        <field name="PN">1040310811</field>
+      </fields>
+      <libsource lib="SamacSys_Parts" part="104031-0811" description="microSD 1.10mm SMT push-pull memory card microSD 1.10mm SMT push-pull memory card"/>
+      <property name="Description" value="microSD 1.10mm SMT push-pull memory card microSD 1.10mm SMT push-pull memory card"/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="Molex"/>
+      <property name="Manufacturer_Part_Number" value="104031-0811"/>
+      <property name="Mouser Part Number" value="538-104031-0811"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/Molex/104031-0811?qs=udsGRKD4nA3Tvy7wqky%252BuA%3D%3D"/>
+      <property name="Arrow Part Number" value=""/>
+      <property name="Arrow Price/Stock" value=""/>
+      <property name="PN" value="1040310811"/>
+      <property name="LCSC" value="C585350"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="microSD 1.10mm SMT push-pull memory card microSD 1.10mm SMT push-pull memory card"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eb494f91-bc8e-43f6-8fe9-d70c43d08a20</tstamps>
+    </comp>
+    <comp ref="J1401">
+      <value>Conn_01x06</value>
+      <footprint>Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal</footprint>
+      <fields>
+        <field name="LCSC">C133065</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x06" description="Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="LCSC" value="C133065"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="ki_keywords" value="connector"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000061e4eb08</tstamps>
+    </comp>
+    <comp ref="J1402">
+      <value>Conn_01x04</value>
+      <footprint>Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal</footprint>
+      <fields>
+        <field name="LCSC">C189895</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="LCSC" value="C189895"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="ki_keywords" value="connector"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000621d4cea</tstamps>
+    </comp>
+    <comp ref="J1501">
+      <value>Conn_01x02</value>
+      <footprint>TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal</footprint>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="ki_keywords" value="connector"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b70900ed-d744-4c78-a19f-643a141f176f</tstamps>
+    </comp>
+    <comp ref="J1801">
+      <value>Conn_01x02</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="ki_keywords" value="connector"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dcecd228-efba-4e91-8501-6a3251963d6d</tstamps>
+    </comp>
+    <comp ref="J1901">
+      <value>Conn_01x02</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="ki_keywords" value="connector"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2707f1d6-b2c1-4f94-b113-e04b28cb9452</tstamps>
+    </comp>
+    <comp ref="J2001">
+      <value>Conn_02x05_Odd_Even</value>
+      <footprint>Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical</footprint>
+      <libsource lib="Connector_Generic" part="Conn_02x05_Odd_Even" description="Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="ki_keywords" value="connector"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fa5198bf-0b24-4b98-880d-1332303a127f</tstamps>
+    </comp>
+    <comp ref="JP601">
+      <value>SolderJumper_3_Open</value>
+      <footprint>Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm</footprint>
+      <libsource lib="Jumper" part="SolderJumper_3_Open" description="Solder Jumper, 3-pole, open"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Solder Jumper, 3-pole, open"/>
+      <property name="ki_keywords" value="Solder Jumper SPDT"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c7f2d8d3-3bf6-412e-a685-6424d011b745</tstamps>
+    </comp>
+    <comp ref="L101">
+      <value>4.7u</value>
+      <footprint>SamacSys_Parts:WE-PDF59</footprint>
+      <fields>
+        <field name="LCSC">C2045472</field>
+        <field name="PN">7447797470‎</field>
+      </fields>
+      <libsource lib="Device" part="L" description="Inductor"/>
+      <property name="PN" value="7447797470‎"/>
+      <property name="LCSC" value="C2045472"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Inductor"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000061fb3c9c</tstamps>
+    </comp>
+    <comp ref="LS2101">
+      <value>PKMCS0909E4000-R1</value>
+      <footprint>SamacSys_Parts:PKMCS</footprint>
+      <datasheet>http://www.murata.com/~/media/webrenewal/products/sound/sounder/vppt-buzj083-d.ashx</datasheet>
+      <fields>
+        <field name="Description">Piezo Buzzer 9x9mm 4kHz 1.9mm Murata Maximum of +/-12.5 V 65dB SMD Sounder External Piezo Buzzer, Maximum of 4 kHz</field>
+        <field name="LCSC">C910763</field>
+        <field name="Manufacturer_Name">Murata Electronics</field>
+        <field name="Manufacturer_Part_Number">PKMCS0909E4000-R1</field>
+        <field name="Mouser Part Number">81-PKMCS0909E4000-R1</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Murata-Electronics/PKMCS0909E4000-R1?qs=YqJ97pz8ambMt2Tf4F1Kig%3D%3D</field>
+        <field name="PN">PKMCS0909E4000-R1‎</field>
+      </fields>
+      <libsource lib="SamacSys_Parts" part="PKMCS0909E4000-R1" description="Piezo Buzzer 9x9mm 4kHz 1.9mm Murata Maximum of +/-12.5 V 65dB SMD Sounder External Piezo Buzzer, Maximum of 4 kHz"/>
+      <property name="Description" value="Piezo Buzzer 9x9mm 4kHz 1.9mm Murata Maximum of +/-12.5 V 65dB SMD Sounder External Piezo Buzzer, Maximum of 4 kHz"/>
+      <property name="Height" value=""/>
+      <property name="Mouser Part Number" value="81-PKMCS0909E4000-R1"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/Murata-Electronics/PKMCS0909E4000-R1?qs=YqJ97pz8ambMt2Tf4F1Kig%3D%3D"/>
+      <property name="Manufacturer_Name" value="Murata Electronics"/>
+      <property name="Manufacturer_Part_Number" value="PKMCS0909E4000-R1"/>
+      <property name="PN" value="PKMCS0909E4000-R1‎"/>
+      <property name="LCSC" value="C910763"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Piezo Buzzer 9x9mm 4kHz 1.9mm Murata Maximum of +/-12.5 V 65dB SMD Sounder External Piezo Buzzer, Maximum of 4 kHz"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7593de09-ecca-4edf-96ce-e6ddf7bf1c98</tstamps>
+    </comp>
+    <comp ref="M601">
+      <value>Motor_Servo</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <datasheet>http://forums.parallax.com/uploads/attachments/46831/74481.png</datasheet>
+      <libsource lib="Motor" part="Motor_Servo" description="Servo Motor (Futaba, HiTec, JR connector)"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Servo Motor (Futaba, HiTec, JR connector)"/>
+      <property name="ki_keywords" value="Servo Motor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006241c880</tstamps>
+    </comp>
+    <comp ref="M602">
+      <value>Motor_Servo</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <datasheet>http://forums.parallax.com/uploads/attachments/46831/74481.png</datasheet>
+      <libsource lib="Motor" part="Motor_Servo" description="Servo Motor (Futaba, HiTec, JR connector)"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Servo Motor (Futaba, HiTec, JR connector)"/>
+      <property name="ki_keywords" value="Servo Motor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000062402376</tstamps>
+    </comp>
+    <comp ref="M603">
+      <value>Motor_Servo</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <datasheet>http://forums.parallax.com/uploads/attachments/46831/74481.png</datasheet>
+      <libsource lib="Motor" part="Motor_Servo" description="Servo Motor (Futaba, HiTec, JR connector)"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Servo Motor (Futaba, HiTec, JR connector)"/>
+      <property name="ki_keywords" value="Servo Motor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000061fa1b24</tstamps>
+    </comp>
+    <comp ref="M604">
+      <value>Motor_Servo</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <datasheet>http://forums.parallax.com/uploads/attachments/46831/74481.png</datasheet>
+      <libsource lib="Motor" part="Motor_Servo" description="Servo Motor (Futaba, HiTec, JR connector)"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Servo Motor (Futaba, HiTec, JR connector)"/>
+      <property name="ki_keywords" value="Servo Motor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000061fee6bd</tstamps>
+    </comp>
+    <comp ref="Q101">
+      <value>DMG2301L-7</value>
+      <footprint>SamacSys_Parts:SOT96P240X110-3N</footprint>
+      <datasheet>https://www.mouser.com/datasheet/2/115/DMG2301L-959562.pdf</datasheet>
+      <fields>
+        <field name="Arrow Part Number">DMG2301L-7</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/dmg2301l-7/diodes-incorporated?region=nac</field>
+        <field name="Description">MOSFET MOSFET BVDSS</field>
+        <field name="Height">1.1</field>
+        <field name="LCSC">C102619</field>
+        <field name="Manufacturer_Name">Diodes Inc.</field>
+        <field name="Manufacturer_Part_Number">DMG2301L-7</field>
+        <field name="Mouser Part Number">621-DMG2301L-7</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/DMG2301L-7?qs=60RJRzIpcl8mqpUzCaZuxQ%3D%3D</field>
+        <field name="PN">DMG2301L-7‎</field>
+      </fields>
+      <libsource lib="SamacSys_Parts" part="DMG2301L-7" description="MOSFET MOSFET BVDSS"/>
+      <property name="Description" value="MOSFET MOSFET BVDSS"/>
+      <property name="Height" value="1.1"/>
+      <property name="Manufacturer_Name" value="Diodes Inc."/>
+      <property name="Manufacturer_Part_Number" value="DMG2301L-7"/>
+      <property name="Mouser Part Number" value="621-DMG2301L-7"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/DMG2301L-7?qs=60RJRzIpcl8mqpUzCaZuxQ%3D%3D"/>
+      <property name="Arrow Part Number" value="DMG2301L-7"/>
+      <property name="Arrow Price/Stock" value="https://www.arrow.com/en/products/dmg2301l-7/diodes-incorporated?region=nac"/>
+      <property name="PN" value="DMG2301L-7‎"/>
+      <property name="LCSC" value="C102619"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="MOSFET MOSFET BVDSS"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d8d62b2a-8bcd-4b7b-9e7c-9fb436249584</tstamps>
+    </comp>
+    <comp ref="Q201">
+      <value>DMG3415UFY4Q-7</value>
+      <footprint>SamacSys_Parts:DMG3415UFY47</footprint>
+      <datasheet>https://www.diodes.com/assets/Datasheets/DMG3415UFY4Q.pdf</datasheet>
+      <fields>
+        <field name="Arrow Part Number">DMG3415UFY4Q-7</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/dmg3415ufy4q-7/diodes-incorporated?region=nac</field>
+        <field name="Description">MOSFET P-Ch -16V Enh FET 8Vgss -12A 0.65W</field>
+        <field name="LCSC">C5124975</field>
+        <field name="Manufacturer_Name">Diodes Inc.</field>
+        <field name="Manufacturer_Part_Number">DMG3415UFY4Q-7</field>
+        <field name="Mouser Part Number">621-DMG3415UFY4Q-7</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/DMG3415UFY4Q-7?qs=CfuTe0PnivoF8aopa2vWtw%3D%3D</field>
+        <field name="PN">DMG3415UFY4Q-7‎</field>
+      </fields>
+      <libsource lib="SamacSys_Parts" part="DMG3415UFY4Q-7" description="MOSFET P-Ch -16V Enh FET 8Vgss -12A 0.65W"/>
+      <property name="Description" value="MOSFET P-Ch -16V Enh FET 8Vgss -12A 0.65W"/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="Diodes Inc."/>
+      <property name="Manufacturer_Part_Number" value="DMG3415UFY4Q-7"/>
+      <property name="Mouser Part Number" value="621-DMG3415UFY4Q-7"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/DMG3415UFY4Q-7?qs=CfuTe0PnivoF8aopa2vWtw%3D%3D"/>
+      <property name="Arrow Part Number" value="DMG3415UFY4Q-7"/>
+      <property name="Arrow Price/Stock" value="https://www.arrow.com/en/products/dmg3415ufy4q-7/diodes-incorporated?region=nac"/>
+      <property name="PN" value="DMG3415UFY4Q-7‎"/>
+      <property name="LCSC" value="C5124975"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="MOSFET P-Ch -16V Enh FET 8Vgss -12A 0.65W"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8b0bfdc2-2b69-4c7e-9253-5a802b2eadce</tstamps>
+    </comp>
+    <comp ref="Q401">
+      <value>RQ3E100BNTB</value>
+      <footprint>SamacSys_Parts:HSMT8</footprint>
+      <datasheet>https://mouser.componentsearchengine.com/Datasheets/2/RQ3E100BNTB.pdf</datasheet>
+      <fields>
+        <field name="Description">RQ3E100BNTB N-Channel MOSFET, 21 A, 30 V RQ3E100BN, 8-Pin HSMT ROHM</field>
+        <field name="LCSC">C2924212</field>
+        <field name="Manufacturer_Name">ROHM Semiconductor</field>
+        <field name="Manufacturer_Part_Number">RQ3E100BNTB</field>
+        <field name="Mouser Part Number">755-RQ3E100BNTB</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/ROHM-Semiconductor/RQ3E100BNTB?qs=npTsUczJOtO8HxsK5LUjOw%3D%3D</field>
+        <field name="PN">RQ3E100BNTB‎</field>
+      </fields>
+      <libsource lib="" part="RQ3E100BNTB_1" description="RQ3E100BNTB N-Channel MOSFET, 21 A, 30 V RQ3E100BN, 8-Pin HSMT ROHM"/>
+      <property name="Description" value="RQ3E100BNTB N-Channel MOSFET, 21 A, 30 V RQ3E100BN, 8-Pin HSMT ROHM"/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="ROHM Semiconductor"/>
+      <property name="Manufacturer_Part_Number" value="RQ3E100BNTB"/>
+      <property name="Mouser Part Number" value="755-RQ3E100BNTB"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/ROHM-Semiconductor/RQ3E100BNTB?qs=npTsUczJOtO8HxsK5LUjOw%3D%3D"/>
+      <property name="Arrow Part Number" value=""/>
+      <property name="Arrow Price/Stock" value=""/>
+      <property name="PN" value="RQ3E100BNTB‎"/>
+      <property name="LCSC" value="C2924212"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="RQ3E100BNTB N-Channel MOSFET, 21 A, 30 V RQ3E100BN, 8-Pin HSMT ROHM"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>af024229-9f14-48aa-bef5-d6b444bae6f6</tstamps>
+    </comp>
+    <comp ref="Q411">
+      <value>RQ3E100BNTB</value>
+      <footprint>SamacSys_Parts:HSMT8</footprint>
+      <datasheet>https://mouser.componentsearchengine.com/Datasheets/2/RQ3E100BNTB.pdf</datasheet>
+      <fields>
+        <field name="Description">RQ3E100BNTB N-Channel MOSFET, 21 A, 30 V RQ3E100BN, 8-Pin HSMT ROHM</field>
+        <field name="LCSC">C2924212</field>
+        <field name="Manufacturer_Name">ROHM Semiconductor</field>
+        <field name="Manufacturer_Part_Number">RQ3E100BNTB</field>
+        <field name="Mouser Part Number">755-RQ3E100BNTB</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/ROHM-Semiconductor/RQ3E100BNTB?qs=npTsUczJOtO8HxsK5LUjOw%3D%3D</field>
+        <field name="PN">RQ3E100BNTB‎</field>
+      </fields>
+      <libsource lib="" part="RQ3E100BNTB_1" description="RQ3E100BNTB N-Channel MOSFET, 21 A, 30 V RQ3E100BN, 8-Pin HSMT ROHM"/>
+      <property name="Description" value="RQ3E100BNTB N-Channel MOSFET, 21 A, 30 V RQ3E100BN, 8-Pin HSMT ROHM"/>
+      <property name="Height" value=""/>
+      <property name="Manufacturer_Name" value="ROHM Semiconductor"/>
+      <property name="Manufacturer_Part_Number" value="RQ3E100BNTB"/>
+      <property name="Mouser Part Number" value="755-RQ3E100BNTB"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/ROHM-Semiconductor/RQ3E100BNTB?qs=npTsUczJOtO8HxsK5LUjOw%3D%3D"/>
+      <property name="Arrow Part Number" value=""/>
+      <property name="Arrow Price/Stock" value=""/>
+      <property name="PN" value="RQ3E100BNTB‎"/>
+      <property name="LCSC" value="C2924212"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="RQ3E100BNTB N-Channel MOSFET, 21 A, 30 V RQ3E100BN, 8-Pin HSMT ROHM"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e378564a-a07b-44c7-8875-9b80a4e15566</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>27.4</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C274349</field>
+        <field name="PN">RC0402FR-0727R4L</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-0727R4L"/>
+      <property name="LCSC" value="C274349"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060c41a94</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>27.4</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C274349</field>
+        <field name="PN">RC0402FR-0727R4L</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-0727R4L"/>
+      <property name="LCSC" value="C274349"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060c4234a</tstamps>
+    </comp>
+    <comp ref="R101">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C5842954</field>
+        <field name="PN">RC0402FR-07100KL</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-07100KL"/>
+      <property name="LCSC" value="C5842954"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000061e00751</tstamps>
+    </comp>
+    <comp ref="R102">
+      <value>56.2k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C183355</field>
+        <field name="PN">RC0402FR-0756K2L</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-0756K2L"/>
+      <property name="LCSC" value="C183355"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000061f7977e</tstamps>
+    </comp>
+    <comp ref="R103">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C60490</field>
+        <field name="PN">RC0402FR-0710KL</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-0710KL"/>
+      <property name="LCSC" value="C60490"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000061e2d01f</tstamps>
+    </comp>
+    <comp ref="R201">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C5842954</field>
+        <field name="PN">RC0402FR-07100KL</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-07100KL"/>
+      <property name="LCSC" value="C5842954"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4053cd59-3ea4-4a34-878e-4198f6bd462d</tstamps>
+    </comp>
+    <comp ref="R401">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C60490</field>
+        <field name="PN">RC0402FR-0710KL‎</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-0710KL‎"/>
+      <property name="LCSC" value="C60490"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>106c8e66-ecfe-4072-a5e3-3040719bc918</tstamps>
+    </comp>
+    <comp ref="R402">
+      <value>30k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C138008</field>
+        <field name="PN">RC0402FR-0730KL</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-0730KL"/>
+      <property name="LCSC" value="C138008"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>950d5ade-bd46-4d1b-9c79-215c4c241c08</tstamps>
+    </comp>
+    <comp ref="R403">
+      <value>150k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C93947</field>
+        <field name="PN">RC0402FR-07150KL</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-07150KL"/>
+      <property name="LCSC" value="C93947"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8a05f84e-6034-4290-bf1e-c38b81a3663d</tstamps>
+    </comp>
+    <comp ref="R411">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C60490</field>
+        <field name="PN">RC0402FR-0710KL‎</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-0710KL‎"/>
+      <property name="LCSC" value="C60490"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c7358368-adef-4020-8630-d2396ab3a89b</tstamps>
+    </comp>
+    <comp ref="R412">
+      <value>30k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C138008</field>
+        <field name="PN">RC0402FR-0730KL</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-0730KL"/>
+      <property name="LCSC" value="C138008"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>47299fb1-231d-4fbf-9302-41caae6657eb</tstamps>
+    </comp>
+    <comp ref="R413">
+      <value>150k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C93947</field>
+        <field name="PN">RC0402FR-07150KL</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-07150KL"/>
+      <property name="LCSC" value="C93947"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb216dc5-8a1e-4129-a15e-1f50203bcedb</tstamps>
+    </comp>
+    <comp ref="R701">
+      <value>30k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C138008</field>
+        <field name="PN">RC0402FR-0730KL</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-0730KL"/>
+      <property name="LCSC" value="C138008"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>394ca729-892f-4b71-b6a0-a299c2571586</tstamps>
+    </comp>
+    <comp ref="R702">
+      <value>150k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C93947</field>
+        <field name="PN">RC0402FR-07150KL</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-07150KL"/>
+      <property name="LCSC" value="C93947"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>41f34b1e-44d9-4d02-a1a1-6bbbf82146f2</tstamps>
+    </comp>
+    <comp ref="R711">
+      <value>30k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C138008</field>
+        <field name="PN">RC0402FR-0730KL</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-0730KL"/>
+      <property name="LCSC" value="C138008"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>af2a7578-57aa-4584-9fa9-6400c4a821ca</tstamps>
+    </comp>
+    <comp ref="R712">
+      <value>150k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C93947</field>
+        <field name="PN">RC0402FR-07150KL</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-07150KL"/>
+      <property name="LCSC" value="C93947"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6a180251-fad0-4435-9a6c-41f5e820bcf1</tstamps>
+    </comp>
+    <comp ref="R901">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C851821</field>
+        <field name="PN">RC0402FR-071KP</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-071KP"/>
+      <property name="LCSC" value="C851821"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>19ab1d20-ea0c-450c-86bc-94f3d2923d32</tstamps>
+    </comp>
+    <comp ref="R902">
+      <value>DNF</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>70ac5f7c-e5c7-4560-b2c5-f4a1eac58350</tstamps>
+    </comp>
+    <comp ref="R1201">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C105871</field>
+        <field name="PN">RC0402FR-074K7L</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-074K7L"/>
+      <property name="LCSC" value="C105871"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0f986320-3718-4320-b6be-d70d88c38dca</tstamps>
+    </comp>
+    <comp ref="R1202">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C105871</field>
+        <field name="PN">RC0402FR-074K7L</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-074K7L"/>
+      <property name="LCSC" value="C105871"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>75caaab9-e6d6-4e88-827e-78291484c001</tstamps>
+    </comp>
+    <comp ref="R1601">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C851821</field>
+        <field name="PN">RC0402FR-071KP‎</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-071KP‎"/>
+      <property name="LCSC" value="C851821"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060d3fe13</tstamps>
+    </comp>
+    <comp ref="R1611">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C851821</field>
+        <field name="PN">RC0402FR-071KP‎</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-071KP‎"/>
+      <property name="LCSC" value="C851821"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060d5171f</tstamps>
+    </comp>
+    <comp ref="R1701">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="LCSC">C851821</field>
+        <field name="PN">RC0402FR-071KP</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="PN" value="RC0402FR-071KP"/>
+      <property name="LCSC" value="C851821"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Resistor"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c8928a33-1e7b-4d05-9097-62a0a947d692</tstamps>
+    </comp>
+    <comp ref="S101">
+      <value>CL-SB-22B-01T</value>
+      <footprint>SamacSys_Parts:CLSB22B01T</footprint>
+      <datasheet>https://www.nidec-copal-electronics.com/e/catalog/switch/cl-sb.pdf</datasheet>
+      <fields>
+        <field name="Description">SWITCH SLIDE DPDT 200MA 12V</field>
+        <field name="Height">5.5</field>
+        <field name="LCSC">C2921662</field>
+        <field name="Manufacturer_Name">Copal Electronics</field>
+        <field name="Manufacturer_Part_Number">CL-SB-22B-01T</field>
+        <field name="PN">CL-SB-22B-01T‎</field>
+      </fields>
+      <libsource lib="SamacSys_Parts" part="CL-SB-22B-01T" description="SWITCH SLIDE DPDT 200MA 12V"/>
+      <property name="Description" value="SWITCH SLIDE DPDT 200MA 12V"/>
+      <property name="Height" value="5.5"/>
+      <property name="Manufacturer_Name" value="Copal Electronics"/>
+      <property name="Manufacturer_Part_Number" value="CL-SB-22B-01T"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Arrow Part Number" value=""/>
+      <property name="Arrow Price/Stock" value=""/>
+      <property name="PN" value="CL-SB-22B-01T‎"/>
+      <property name="LCSC" value="C2921662"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="SWITCH SLIDE DPDT 200MA 12V"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5197e0af-e7cc-47f8-ae06-63bdb027daec</tstamps>
+    </comp>
+    <comp ref="TP101">
+      <value>5V Test</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="test point"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4f554231-81c9-42b5-a0b5-05d40567223a</tstamps>
+    </comp>
+    <comp ref="TP201">
+      <value>3V Test</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="test point"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bc2e0888-3dc4-41ac-b138-8228ad11c32f</tstamps>
+    </comp>
+    <comp ref="TP301">
+      <value>VBUS Test</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="test point"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7eb5d656-ec0a-41ba-acba-7e43b6faa7d6</tstamps>
+    </comp>
+    <comp ref="TP1201">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="test point"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3e48b830-41c5-423c-82a3-1613b9cd2e36</tstamps>
+    </comp>
+    <comp ref="TP1202">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.0mm</footprint>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="LCSC" value=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="test point"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>594f9990-01c3-48c4-974e-416f06630e88</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>RP2040</value>
+      <footprint>RP2040_minimal:RP2040-QFN-56</footprint>
+      <fields>
+        <field name="LCSC">C2040</field>
+        <field name="PN">SC0914(13)</field>
+      </fields>
+      <libsource lib="RP2040_minimal-cache" part="MCU_RaspberryPi_RP2040_RP2040" description=""/>
+      <property name="PN" value="SC0914(13)"/>
+      <property name="LCSC" value="C2040"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060bfd6f5</tstamps>
+    </comp>
+    <comp ref="U201">
+      <value>NCP1117-3.3_SOT223</value>
+      <footprint>Package_TO_SOT_SMD:SOT-223-3_TabPin2</footprint>
+      <datasheet>http://www.onsemi.com/pub_link/Collateral/NCP1117-D.PDF</datasheet>
+      <fields>
+        <field name="LCSC">C26537</field>
+        <field name="PN">NCP1117IST33T3G</field>
+      </fields>
+      <libsource lib="Regulator_Linear" part="NCP1117-3.3_SOT223" description="1A Low drop-out regulator, Fixed Output 3.3V, SOT-223"/>
+      <property name="PN" value="NCP1117IST33T3G"/>
+      <property name="LCSC" value="C26537"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="1A Low drop-out regulator, Fixed Output 3.3V, SOT-223"/>
+      <property name="ki_keywords" value="REGULATOR LDO 3.3V"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060c01ec8</tstamps>
+    </comp>
+    <comp ref="Y1701">
+      <value>ABM8-12.000MHz-20-B1U-T</value>
+      <footprint>SamacSys_Parts:ABM812000MHz20B1UT</footprint>
+      <datasheet>https://abracon.com/Resonators/abm8.pdf</datasheet>
+      <fields>
+        <field name="Arrow Part Number">ABM8-12.000MHZ-20-B1U-T</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/abm8-12.000mhz-20-b1u-t/abracon</field>
+        <field name="Description">Crystals 20</field>
+        <field name="Height">0.8</field>
+        <field name="LCSC">C1986468</field>
+        <field name="Manufacturer_Name">ABRACON</field>
+        <field name="Manufacturer_Part_Number">ABM8-12.000MHz-20-B1U-T</field>
+        <field name="Mouser Part Number">815-M812000MHZ20B1UT</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/ABRACON/ABM8-12000MHz-20-B1U-T?qs=vLWxofP3U2yROOOva%252BwLbA%3D%3D</field>
+        <field name="PN">ABM8-12.000MHZ-20-B1U-T</field>
+      </fields>
+      <libsource lib="SamacSys_Parts" part="ABM8-12.000MHz-20-B1U-T" description="Crystals 20"/>
+      <property name="Description" value="Crystals 20"/>
+      <property name="Height" value="0.8"/>
+      <property name="Manufacturer_Name" value="ABRACON"/>
+      <property name="Manufacturer_Part_Number" value="ABM8-12.000MHz-20-B1U-T"/>
+      <property name="Mouser Part Number" value="815-M812000MHZ20B1UT"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/ABRACON/ABM8-12000MHz-20-B1U-T?qs=vLWxofP3U2yROOOva%252BwLbA%3D%3D"/>
+      <property name="Arrow Part Number" value="ABM8-12.000MHZ-20-B1U-T"/>
+      <property name="Arrow Price/Stock" value="https://www.arrow.com/en/products/abm8-12.000mhz-20-b1u-t/abracon"/>
+      <property name="PN" value="ABM8-12.000MHZ-20-B1U-T"/>
+      <property name="LCSC" value="C1986468"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PicoBFC.kicad_sch"/>
+      <property name="ki_description" value="Crystals 20"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8229c230-aed8-4ca2-b74a-17c5cba5277a</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="" part="RQ3E100BNTB_1">
+      <description>RQ3E100BNTB N-Channel MOSFET, 21 A, 30 V RQ3E100BN, 8-Pin HSMT ROHM</description>
+      <docs>https://mouser.componentsearchengine.com/Datasheets/2/RQ3E100BNTB.pdf</docs>
+      <fields>
+        <field name="Reference">Q401</field>
+        <field name="Value">RQ3E100BNTB</field>
+        <field name="Footprint">SamacSys_Parts:HSMT8</field>
+        <field name="Datasheet">https://mouser.componentsearchengine.com/Datasheets/2/RQ3E100BNTB.pdf</field>
+        <field name="Description">RQ3E100BNTB N-Channel MOSFET, 21 A, 30 V RQ3E100BN, 8-Pin HSMT ROHM</field>
+        <field name="Manufacturer_Name">ROHM Semiconductor</field>
+        <field name="Manufacturer_Part_Number">RQ3E100BNTB</field>
+        <field name="Mouser Part Number">755-RQ3E100BNTB</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/ROHM-Semiconductor/RQ3E100BNTB?qs=npTsUczJOtO8HxsK5LUjOw%3D%3D</field>
+        <field name="PN">RQ3E100BNTB‎</field>
+      </fields>
+      <pins>
+        <pin num="1" name="S_1" type="passive"/>
+        <pin num="2" name="S_2" type="passive"/>
+        <pin num="3" name="S_3" type="passive"/>
+        <pin num="4" name="G" type="passive"/>
+        <pin num="5" name="D_1" type="passive"/>
+        <pin num="6" name="D_2" type="passive"/>
+        <pin num="7" name="D_3" type="passive"/>
+        <pin num="8" name="D_4" type="passive"/>
+        <pin num="9" name="EP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="TestPoint">
+      <description>test point</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Pin*</fp>
+        <fp>Test*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TestPoint</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="USB_B_Micro">
+      <description>USB Micro Type B connector</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>USB*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB_B_Micro</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VBUS" type="power_out"/>
+        <pin num="2" name="D-" type="bidirectional"/>
+        <pin num="3" name="D+" type="bidirectional"/>
+        <pin num="4" name="ID" type="passive"/>
+        <pin num="5" name="GND" type="power_out"/>
+        <pin num="6" name="Shield" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x02">
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x04">
+      <description>Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x04</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x06">
+      <description>Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x06</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_02x05_Odd_Even">
+      <description>Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_2x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_02x05_Odd_Even</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+        <pin num="7" name="Pin_7" type="passive"/>
+        <pin num="8" name="Pin_8" type="passive"/>
+        <pin num="9" name="Pin_9" type="passive"/>
+        <pin num="10" name="Pin_10" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Fuse">
+      <description>Fuse</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>*Fuse*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Fuse</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="L">
+      <description>Inductor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Choke_*</fp>
+        <fp>*Coil*</fp>
+        <fp>Inductor_*</fp>
+        <fp>L_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="LED">
+      <description>Light emitting diode</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Jumper" part="SolderJumper_3_Open">
+      <description>Solder Jumper, 3-pole, open</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>SolderJumper*Open*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">SolderJumper_3_Open</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="C" type="input"/>
+        <pin num="3" name="B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="LED" part="WS2812">
+      <description>RGB LED with integrated controller</description>
+      <docs>https://cdn-shop.adafruit.com/datasheets/WS2812.pdf</docs>
+      <footprints>
+        <fp>LED*WS2812*PLCC*5.0x5.0mm*P1.6mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">WS2812</field>
+        <field name="Footprint">LED_SMD:LED_WS2812_PLCC6_5.0x5.0mm_P1.6mm</field>
+        <field name="Datasheet">https://cdn-shop.adafruit.com/datasheets/WS2812.pdf</field>
+      </fields>
+      <pins>
+        <pin num="1" name="DOUT" type="output"/>
+        <pin num="2" name="DIN" type="input"/>
+        <pin num="3" name="VCC" type="power_in"/>
+        <pin num="4" name="NC" type="no_connect"/>
+        <pin num="5" name="VDD" type="power_in"/>
+        <pin num="6" name="VSS" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mechanical" part="MountingHole">
+      <description>Mounting Hole without connection</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>MountingHole*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">MountingHole</field>
+        <field name="Datasheet">~</field>
+      </fields>
+    </libpart>
+    <libpart lib="Motor" part="Motor_Servo">
+      <description>Servo Motor (Futaba, HiTec, JR connector)</description>
+      <docs>http://forums.parallax.com/uploads/attachments/46831/74481.png</docs>
+      <footprints>
+        <fp>PinHeader*P2.54mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">M</field>
+        <field name="Value">Motor_Servo</field>
+        <field name="Datasheet">http://forums.parallax.com/uploads/attachments/46831/74481.png</field>
+      </fields>
+      <pins>
+        <pin num="1" name="PWM" type="passive"/>
+        <pin num="2" name="+" type="passive"/>
+        <pin num="3" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RP2040_minimal-cache" part="MCU_RaspberryPi_RP2040_RP2040">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">MCU_RaspberryPi_RP2040_RP2040</field>
+        <field name="Footprint">RP2040_minimal:RP2040-QFN-56</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IOVDD" type="power_in"/>
+        <pin num="2" name="GPIO0" type="bidirectional"/>
+        <pin num="3" name="GPIO1" type="bidirectional"/>
+        <pin num="4" name="GPIO2" type="bidirectional"/>
+        <pin num="5" name="GPIO3" type="bidirectional"/>
+        <pin num="6" name="GPIO4" type="bidirectional"/>
+        <pin num="7" name="GPIO5" type="bidirectional"/>
+        <pin num="8" name="GPIO6" type="bidirectional"/>
+        <pin num="9" name="GPIO7" type="bidirectional"/>
+        <pin num="10" name="IOVDD" type="power_in"/>
+        <pin num="11" name="GPIO8" type="bidirectional"/>
+        <pin num="12" name="GPIO9" type="bidirectional"/>
+        <pin num="13" name="GPIO10" type="bidirectional"/>
+        <pin num="14" name="GPIO11" type="bidirectional"/>
+        <pin num="15" name="GPIO12" type="bidirectional"/>
+        <pin num="16" name="GPIO13" type="bidirectional"/>
+        <pin num="17" name="GPIO14" type="bidirectional"/>
+        <pin num="18" name="GPIO15" type="bidirectional"/>
+        <pin num="19" name="TESTEN" type="passive"/>
+        <pin num="20" name="XIN" type="input"/>
+        <pin num="21" name="XOUT" type="passive"/>
+        <pin num="22" name="IOVDD" type="power_in"/>
+        <pin num="23" name="DVDD" type="power_in"/>
+        <pin num="24" name="SWCLK" type="output"/>
+        <pin num="25" name="SWD" type="bidirectional"/>
+        <pin num="26" name="RUN" type="input"/>
+        <pin num="27" name="GPIO16" type="bidirectional"/>
+        <pin num="28" name="GPIO17" type="bidirectional"/>
+        <pin num="29" name="GPIO18" type="bidirectional"/>
+        <pin num="30" name="GPIO19" type="bidirectional"/>
+        <pin num="31" name="GPIO20" type="bidirectional"/>
+        <pin num="32" name="GPIO21" type="bidirectional"/>
+        <pin num="33" name="IOVDD" type="power_in"/>
+        <pin num="34" name="GPIO22" type="bidirectional"/>
+        <pin num="35" name="GPIO23" type="bidirectional"/>
+        <pin num="36" name="GPIO24" type="bidirectional"/>
+        <pin num="37" name="GPIO25" type="bidirectional"/>
+        <pin num="38" name="GPIO26_ADC0" type="bidirectional"/>
+        <pin num="39" name="GPIO27_ADC1" type="bidirectional"/>
+        <pin num="40" name="GPIO28_ADC2" type="bidirectional"/>
+        <pin num="41" name="GPIO29_ADC3" type="bidirectional"/>
+        <pin num="42" name="IOVDD" type="power_in"/>
+        <pin num="43" name="ADC_AVDD" type="power_in"/>
+        <pin num="44" name="VREG_IN" type="power_in"/>
+        <pin num="45" name="VREG_VOUT" type="power_out"/>
+        <pin num="46" name="USB_DM" type="bidirectional"/>
+        <pin num="47" name="USB_DP" type="bidirectional"/>
+        <pin num="48" name="USB_VDD" type="power_in"/>
+        <pin num="49" name="IOVDD" type="power_in"/>
+        <pin num="50" name="DVDD" type="power_in"/>
+        <pin num="51" name="QSPI_SD3" type="bidirectional"/>
+        <pin num="52" name="QSPI_SCLK" type="output"/>
+        <pin num="53" name="QSPI_SD0" type="bidirectional"/>
+        <pin num="54" name="QSPI_SD2" type="bidirectional"/>
+        <pin num="55" name="QSPI_SD1" type="bidirectional"/>
+        <pin num="56" name="QSPI_SS" type="bidirectional"/>
+        <pin num="57" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Regulator_Linear" part="NCP1117-3.3_SOT223">
+      <description>1A Low drop-out regulator, Fixed Output 3.3V, SOT-223</description>
+      <docs>http://www.onsemi.com/pub_link/Collateral/NCP1117-D.PDF</docs>
+      <footprints>
+        <fp>SOT?223*TabPin2*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">NCP1117-3.3_SOT223</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-223-3_TabPin2</field>
+        <field name="Datasheet">http://www.onsemi.com/pub_link/Collateral/NCP1117-D.PDF</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="VO" type="power_out"/>
+        <pin num="3" name="VI" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="SamacSys_Parts" part="104031-0811">
+      <description>microSD 1.10mm SMT push-pull memory card microSD 1.10mm SMT push-pull memory card</description>
+      <docs>http://www.molex.com/webdocs/datasheets/pdf/en-us/1040310811_MEMORY_CARD_SOCKET.pdf</docs>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">104031-0811</field>
+        <field name="Footprint">1040310811</field>
+        <field name="Datasheet">http://www.molex.com/webdocs/datasheets/pdf/en-us/1040310811_MEMORY_CARD_SOCKET.pdf</field>
+        <field name="Description">microSD 1.10mm SMT push-pull memory card microSD 1.10mm SMT push-pull memory card</field>
+        <field name="Manufacturer_Name">Molex</field>
+        <field name="Manufacturer_Part_Number">104031-0811</field>
+        <field name="Mouser Part Number">538-104031-0811</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Molex/104031-0811?qs=udsGRKD4nA3Tvy7wqky%252BuA%3D%3D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="DAT2" type="passive"/>
+        <pin num="2" name="CD/DAT3" type="passive"/>
+        <pin num="3" name="CMD" type="passive"/>
+        <pin num="4" name="VDD" type="passive"/>
+        <pin num="5" name="CLK" type="passive"/>
+        <pin num="6" name="VSS" type="passive"/>
+        <pin num="7" name="DAT0" type="passive"/>
+        <pin num="8" name="DAT1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SamacSys_Parts" part="ABM8-12.000MHz-20-B1U-T">
+      <description>Crystals 20</description>
+      <docs>https://abracon.com/Resonators/abm8.pdf</docs>
+      <fields>
+        <field name="Reference">Y</field>
+        <field name="Value">ABM8-12.000MHz-20-B1U-T</field>
+        <field name="Footprint">ABM812000MHz20B1UT</field>
+        <field name="Datasheet">https://abracon.com/Resonators/abm8.pdf</field>
+        <field name="Description">Crystals 20</field>
+        <field name="Height">0.8</field>
+        <field name="Manufacturer_Name">ABRACON</field>
+        <field name="Manufacturer_Part_Number">ABM8-12.000MHz-20-B1U-T</field>
+        <field name="Mouser Part Number">815-M812000MHZ20B1UT</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/ABRACON/ABM8-12000MHz-20-B1U-T?qs=vLWxofP3U2yROOOva%252BwLbA%3D%3D</field>
+        <field name="Arrow Part Number">ABM8-12.000MHZ-20-B1U-T</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/abm8-12.000mhz-20-b1u-t/abracon</field>
+      </fields>
+      <pins>
+        <pin num="1" name="CRYSTAL_1" type="passive"/>
+        <pin num="2" name="GND_1" type="passive"/>
+        <pin num="3" name="CRYSTAL_2" type="passive"/>
+        <pin num="4" name="GND_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SamacSys_Parts" part="AP62200WU-7">
+      <description>Switching Voltage Regulators DCDC Conv HV Buck TSOT26 T&amp;R 3K</description>
+      <docs>https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/8773719cd56c9c8fb48ffd720a0376ce.pdf</docs>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">AP62200WU-7</field>
+        <field name="Footprint">SOT95P280X100-6N</field>
+        <field name="Datasheet">https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/8773719cd56c9c8fb48ffd720a0376ce.pdf</field>
+        <field name="Description">Switching Voltage Regulators DCDC Conv HV Buck TSOT26 T&amp;R 3K</field>
+        <field name="Height">1</field>
+        <field name="Manufacturer_Name">Diodes Inc.</field>
+        <field name="Manufacturer_Part_Number">AP62200WU-7</field>
+        <field name="Mouser Part Number">621-AP62200WU-7</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/AP62200WU-7?qs=P1JMDcb91o6Lrrt3Idazjw%3D%3D</field>
+        <field name="Arrow Part Number">AP62200WU-7</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/ap62200wu-7/diodes-incorporated?region=nac</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="SW" type="passive"/>
+        <pin num="3" name="VIN" type="passive"/>
+        <pin num="4" name="FB" type="passive"/>
+        <pin num="5" name="EN" type="passive"/>
+        <pin num="6" name="BST" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SamacSys_Parts" part="BMI160">
+      <description>IMUs - Inertial Measurement Units 6-Axis 950uA</description>
+      <docs>https://datasheet.datasheetarchive.com/originals/distributors/DKDS41/DSANUWW0031095.pdf</docs>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">BMI160</field>
+        <field name="Footprint">PQFN50P300X250X88-14N</field>
+        <field name="Datasheet">https://datasheet.datasheetarchive.com/originals/distributors/DKDS41/DSANUWW0031095.pdf</field>
+        <field name="Description">IMUs - Inertial Measurement Units 6-Axis 950uA</field>
+        <field name="Height">0.88</field>
+        <field name="Manufacturer_Name">Bosch Sensortec</field>
+        <field name="Manufacturer_Part_Number">BMI160</field>
+        <field name="Mouser Part Number">262-BMI160</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Bosch-Sensortec/BMI160?qs=Lj1LZLjqIN1DEsUDgjehlg%3D%3D</field>
+        <field name="Arrow Part Number">BMI160</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/bmi160/bosch</field>
+      </fields>
+      <pins>
+        <pin num="1" name="SDO" type="passive"/>
+        <pin num="2" name="ASDX" type="passive"/>
+        <pin num="3" name="ASCX" type="passive"/>
+        <pin num="4" name="INT1" type="input"/>
+        <pin num="5" name="VDDIO" type="power_in"/>
+        <pin num="6" name="GNDIO" type="power_in"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="VDD" type="power_in"/>
+        <pin num="9" name="INT2" type="input"/>
+        <pin num="10" name="OSCB" type="passive"/>
+        <pin num="11" name="OSCDO" type="passive"/>
+        <pin num="12" name="CSB" type="input"/>
+        <pin num="13" name="SCX" type="passive"/>
+        <pin num="14" name="SDX" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SamacSys_Parts" part="BMM150">
+      <description>Board Mount Hall Effect / Magnetic Sensors 3-Axis 1.56x1.56mm WLCSP-12 Geomagnetic</description>
+      <docs>https://www.arrow.com/en/products/bmm150/bosch</docs>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">BMM150</field>
+        <field name="Footprint">BMM150</field>
+        <field name="Datasheet">https://www.arrow.com/en/products/bmm150/bosch</field>
+        <field name="Description">Board Mount Hall Effect / Magnetic Sensors 3-Axis 1.56x1.56mm WLCSP-12 Geomagnetic</field>
+        <field name="Height">0.6</field>
+        <field name="Manufacturer_Name">Bosch Sensortec</field>
+        <field name="Manufacturer_Part_Number">BMM150</field>
+        <field name="Mouser Part Number">262-BMM150</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Bosch-Sensortec/BMM150?qs=d72FGnIDsgTOmKpCEe6mYw%3D%3D</field>
+        <field name="Arrow Part Number">BMM150</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/bmm150/bosch</field>
+      </fields>
+      <pins>
+        <pin num="A1" name="PS" type="passive"/>
+        <pin num="A3" name="SCK" type="passive"/>
+        <pin num="A5" name="CSB" type="passive"/>
+        <pin num="B2" name="VDDIO" type="passive"/>
+        <pin num="B4" name="SDI" type="passive"/>
+        <pin num="C1" name="SDO" type="passive"/>
+        <pin num="C5" name="GND_1" type="passive"/>
+        <pin num="D2" name="INT" type="passive"/>
+        <pin num="D4" name="DRY" type="passive"/>
+        <pin num="E1" name="GND_2" type="passive"/>
+        <pin num="E3" name="GND_3" type="passive"/>
+        <pin num="E5" name="VDD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SamacSys_Parts" part="BMP384">
+      <description>Board Mount Pressure Sensors Absolute Pressure Sensor</description>
+      <docs>https://www.mouser.in/datasheet/2/783/bst_bmp384_ds003-1954011.pdf</docs>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">BMP384</field>
+        <field name="Footprint">BMP384</field>
+        <field name="Datasheet">https://www.mouser.in/datasheet/2/783/bst_bmp384_ds003-1954011.pdf</field>
+        <field name="Description">Board Mount Pressure Sensors Absolute Pressure Sensor</field>
+        <field name="Height">1</field>
+        <field name="Manufacturer_Name">Bosch Sensortec</field>
+        <field name="Manufacturer_Part_Number">BMP384</field>
+        <field name="Mouser Part Number">262-BMP384</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Bosch-Sensortec/BMP384?qs=IS%252B4QmGtzzqB3KCclqIEVQ%3D%3D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VDDIO" type="passive"/>
+        <pin num="2" name="SCK" type="passive"/>
+        <pin num="3" name="VSS_1" type="passive"/>
+        <pin num="4" name="SDI" type="passive"/>
+        <pin num="5" name="SDO" type="passive"/>
+        <pin num="6" name="CSB" type="passive"/>
+        <pin num="7" name="INT" type="passive"/>
+        <pin num="8" name="VSS_2" type="passive"/>
+        <pin num="9" name="VSS_3" type="passive"/>
+        <pin num="10" name="VDD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SamacSys_Parts" part="CL-SB-22B-01T">
+      <description>SWITCH SLIDE DPDT 200MA 12V</description>
+      <docs>https://www.nidec-copal-electronics.com/e/catalog/switch/cl-sb.pdf</docs>
+      <fields>
+        <field name="Reference">S</field>
+        <field name="Value">CL-SB-22B-01T</field>
+        <field name="Footprint">CLSB22B01T</field>
+        <field name="Datasheet">https://www.nidec-copal-electronics.com/e/catalog/switch/cl-sb.pdf</field>
+        <field name="Description">SWITCH SLIDE DPDT 200MA 12V</field>
+        <field name="Height">5.5</field>
+        <field name="Manufacturer_Name">Copal Electronics</field>
+        <field name="Manufacturer_Part_Number">CL-SB-22B-01T</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SamacSys_Parts" part="DMG2301L-7">
+      <description>MOSFET MOSFET BVDSS</description>
+      <docs>https://www.mouser.com/datasheet/2/115/DMG2301L-959562.pdf</docs>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">DMG2301L-7</field>
+        <field name="Footprint">SOT96P240X110-3N</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/2/115/DMG2301L-959562.pdf</field>
+        <field name="Description">MOSFET MOSFET BVDSS</field>
+        <field name="Height">1.1</field>
+        <field name="Manufacturer_Name">Diodes Inc.</field>
+        <field name="Manufacturer_Part_Number">DMG2301L-7</field>
+        <field name="Mouser Part Number">621-DMG2301L-7</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/DMG2301L-7?qs=60RJRzIpcl8mqpUzCaZuxQ%3D%3D</field>
+        <field name="Arrow Part Number">DMG2301L-7</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/dmg2301l-7/diodes-incorporated?region=nac</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SamacSys_Parts" part="DMG3415UFY4Q-7">
+      <description>MOSFET P-Ch -16V Enh FET 8Vgss -12A 0.65W</description>
+      <docs>https://www.diodes.com/assets/Datasheets/DMG3415UFY4Q.pdf</docs>
+      <fields>
+        <field name="Reference">Q201</field>
+        <field name="Value">DMG3415UFY4Q-7</field>
+        <field name="Footprint">SamacSys_Parts:DMG3415UFY47</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/DMG3415UFY4Q.pdf</field>
+        <field name="Description">MOSFET P-Ch -16V Enh FET 8Vgss -12A 0.65W</field>
+        <field name="Manufacturer_Name">Diodes Inc.</field>
+        <field name="Manufacturer_Part_Number">DMG3415UFY4Q-7</field>
+        <field name="Mouser Part Number">621-DMG3415UFY4Q-7</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/DMG3415UFY4Q-7?qs=CfuTe0PnivoF8aopa2vWtw%3D%3D</field>
+        <field name="Arrow Part Number">DMG3415UFY4Q-7</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/dmg3415ufy4q-7/diodes-incorporated?region=nac</field>
+        <field name="PN">DMG3415UFY4Q-7‎</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+        <pin num="4" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SamacSys_Parts" part="DRTR5V0U4LP16-7">
+      <description>ESD Suppressors / TVS Diodes</description>
+      <docs>https://www.mouser.com/datasheet/2/115/DRTR5V0U4LP16-892531.pdf</docs>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">DRTR5V0U4LP16-7</field>
+        <field name="Footprint">SON50P161X161X60-7N</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/2/115/DRTR5V0U4LP16-892531.pdf</field>
+        <field name="Description">ESD Suppressors / TVS Diodes</field>
+        <field name="Height">0.605</field>
+        <field name="Manufacturer_Name">Diodes Inc.</field>
+        <field name="Manufacturer_Part_Number">DRTR5V0U4LP16-7</field>
+        <field name="Mouser Part Number">621-DRTR5V0U4LP16-7</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/DRTR5V0U4LP16-7?qs=j1jvDfvplqI1Qt9b3%2FO62g%3D%3D</field>
+        <field name="Arrow Part Number">DRTR5V0U4LP16-7</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/drtr5v0u4lp16-7/diodes-incorporated</field>
+      </fields>
+      <pins>
+        <pin num="1" name="CH_1" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="CH_2" type="passive"/>
+        <pin num="4" name="CH_3" type="passive"/>
+        <pin num="5" name="VDD" type="passive"/>
+        <pin num="6" name="CH_4" type="passive"/>
+        <pin num="7" name="EP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SamacSys_Parts" part="DRV8220DSGR">
+      <description>DRV8220DSGR</description>
+      <docs>https://www.ti.com/lit/gpn/drv8220</docs>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">DRV8220DSGR</field>
+        <field name="Footprint">SON50P200X200X80-9N</field>
+        <field name="Datasheet">https://www.ti.com/lit/gpn/drv8220</field>
+        <field name="Description">DRV8220DSGR</field>
+        <field name="Height">0.8</field>
+        <field name="Mouser Part Number">595-DRV8220DSGR</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Texas-Instruments/DRV8220DSGR?qs=A6eO%252BMLsxmR1BpX9iMystg%3D%3D</field>
+        <field name="Manufacturer_Name">Texas Instruments</field>
+        <field name="Manufacturer_Part_Number">DRV8220DSGR</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VM" type="passive"/>
+        <pin num="2" name="OUT1" type="passive"/>
+        <pin num="3" name="OUT2" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="5" name="IN2/EN" type="passive"/>
+        <pin num="6" name="IN1/PH" type="passive"/>
+        <pin num="7" name="MODE" type="passive"/>
+        <pin num="8" name="NSLEEP" type="passive"/>
+        <pin num="9" name="EP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SamacSys_Parts" part="MBR130T1G">
+      <docs>http://www.onsemi.com/pub/Collateral/MBR130T1-D.PDF</docs>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">MBR130T1G</field>
+        <field name="Footprint">SOD3716X135N</field>
+        <field name="Datasheet">http://www.onsemi.com/pub/Collateral/MBR130T1-D.PDF</field>
+        <field name="Height">1.35</field>
+        <field name="Manufacturer_Name">ON Semiconductor</field>
+        <field name="Manufacturer_Part_Number">MBR130T1G</field>
+        <field name="Mouser Part Number">863-MBR130T1G</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/onsemi/MBR130T1G?qs=3JMERSakebo%252BJOSYnNXaYQ%3D%3D</field>
+        <field name="Arrow Part Number">MBR130T1G</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/mbr130t1g/on-semiconductor?region=nac</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SamacSys_Parts" part="PKMCS0909E4000-R1">
+      <description>Piezo Buzzer 9x9mm 4kHz 1.9mm Murata Maximum of +/-12.5 V 65dB SMD Sounder External Piezo Buzzer, Maximum of 4 kHz</description>
+      <docs>http://www.murata.com/~/media/webrenewal/products/sound/sounder/vppt-buzj083-d.ashx</docs>
+      <fields>
+        <field name="Reference">LS</field>
+        <field name="Value">PKMCS0909E4000-R1</field>
+        <field name="Footprint">PKMCS</field>
+        <field name="Datasheet">http://www.murata.com/~/media/webrenewal/products/sound/sounder/vppt-buzj083-d.ashx</field>
+        <field name="Description">Piezo Buzzer 9x9mm 4kHz 1.9mm Murata Maximum of +/-12.5 V 65dB SMD Sounder External Piezo Buzzer, Maximum of 4 kHz</field>
+        <field name="Mouser Part Number">81-PKMCS0909E4000-R1</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Murata-Electronics/PKMCS0909E4000-R1?qs=YqJ97pz8ambMt2Tf4F1Kig%3D%3D</field>
+        <field name="Manufacturer_Name">Murata Electronics</field>
+        <field name="Manufacturer_Part_Number">PKMCS0909E4000-R1</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SamacSys_Parts" part="W25Q128JVPIM">
+      <description>NOR Flash Serial (SPI, Dual SPI, Quad SPI) 3V/3.3V 128M-bit 16M x 8 6ns 8-Pin WSON EP T/R/Tray/Tube</description>
+      <docs>http://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf</docs>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">W25Q128JVPIM</field>
+        <field name="Footprint">SON127P600X500X80-9N-D</field>
+        <field name="Datasheet">http://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf</field>
+        <field name="Description">NOR Flash Serial (SPI, Dual SPI, Quad SPI) 3V/3.3V 128M-bit 16M x 8 6ns 8-Pin WSON EP T/R/Tray/Tube</field>
+        <field name="Height">0.8</field>
+        <field name="Manufacturer_Name">Winbond</field>
+        <field name="Manufacturer_Part_Number">W25Q128JVPIM</field>
+        <field name="Mouser Part Number">454-W25Q128JVPIM</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Winbond/W25Q128JVPIM?qs=qSfuJ%252Bfl%2Fd62hi5N%252Bd7%252B%252BA%3D%3D</field>
+        <field name="Arrow Part Number">W25Q128JVPIM</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/w25q128jvpim/winbond-electronics?region=nac</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~{CS}" type="passive"/>
+        <pin num="2" name="DO_(IO1)" type="passive"/>
+        <pin num="3" name="~{WP_(IO2})" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="5" name="DI_(IO0)" type="passive"/>
+        <pin num="6" name="CLK" type="passive"/>
+        <pin num="7" name="~{HOLD_OR_}RESET_(IO3)" type="passive"/>
+        <pin num="8" name="VCC" type="passive"/>
+        <pin num="9" name="EP" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Connector">
+      <uri>/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols//Connector.kicad_sym</uri>
+    </library>
+    <library logical="Connector_Generic">
+      <uri>/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols//Connector_Generic.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols//Device.kicad_sym</uri>
+    </library>
+    <library logical="Jumper">
+      <uri>/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols//Jumper.kicad_sym</uri>
+    </library>
+    <library logical="LED">
+      <uri>/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols//LED.kicad_sym</uri>
+    </library>
+    <library logical="Mechanical">
+      <uri>/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols//Mechanical.kicad_sym</uri>
+    </library>
+    <library logical="Motor">
+      <uri>/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols//Motor.kicad_sym</uri>
+    </library>
+    <library logical="RP2040_minimal-cache">
+      <uri>/Users/nathanrignall/Documents/KiCad/PicoBFC/libs/RP2040_minimal-cache.lib</uri>
+    </library>
+    <library logical="Regulator_Linear">
+      <uri>/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols//Regulator_Linear.kicad_sym</uri>
+    </library>
+    <library logical="SamacSys_Parts">
+      <uri>/Users/nathanrignall/Documents/KiCad/KiCadLib/SamacSys_Parts.lib</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+1V1">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="23" pinfunction="DVDD" pintype="power_in"/>
+      <node ref="U1" pin="45" pinfunction="VREG_VOUT" pintype="power_out"/>
+      <node ref="U1" pin="50" pinfunction="DVDD" pintype="power_in"/>
+    </net>
+    <net code="2" name="+3V3">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C1001" pin="1" pintype="passive"/>
+      <node ref="C1002" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C1101" pin="2" pintype="passive"/>
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C1201" pin="1" pintype="passive"/>
+      <node ref="C1202" pin="1" pintype="passive"/>
+      <node ref="C1301" pin="1" pintype="passive"/>
+      <node ref="C1302" pin="1" pintype="passive"/>
+      <node ref="C202" pin="2" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C501" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="C801" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="C901" pin="1" pintype="passive"/>
+      <node ref="D111" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D501" pin="3" pinfunction="VCC" pintype="power_in"/>
+      <node ref="D501" pin="5" pinfunction="VDD" pintype="power_in"/>
+      <node ref="IC1001" pin="A1" pinfunction="PS" pintype="passive"/>
+      <node ref="IC1001" pin="B2" pinfunction="VDDIO" pintype="passive"/>
+      <node ref="IC1001" pin="E5" pinfunction="VDD" pintype="passive"/>
+      <node ref="IC1201" pin="1" pinfunction="VDDIO" pintype="passive"/>
+      <node ref="IC1201" pin="10" pinfunction="VDD" pintype="passive"/>
+      <node ref="IC1201" pin="6" pinfunction="CSB" pintype="passive"/>
+      <node ref="IC1301" pin="12" pinfunction="CSB" pintype="input"/>
+      <node ref="IC1301" pin="5" pinfunction="VDDIO" pintype="power_in"/>
+      <node ref="IC1301" pin="8" pinfunction="VDD" pintype="power_in"/>
+      <node ref="IC801" pin="8" pinfunction="VCC" pintype="passive"/>
+      <node ref="IC901" pin="8" pinfunction="VCC" pintype="passive"/>
+      <node ref="J1101" pin="4" pinfunction="VDD" pintype="passive"/>
+      <node ref="J2001" pin="7" pinfunction="Pin_7" pintype="passive"/>
+      <node ref="R1201" pin="2" pintype="passive"/>
+      <node ref="R1202" pin="2" pintype="passive"/>
+      <node ref="R902" pin="1" pintype="passive"/>
+      <node ref="TP201" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="IOVDD" pintype="power_in"/>
+      <node ref="U1" pin="10" pinfunction="IOVDD" pintype="power_in"/>
+      <node ref="U1" pin="22" pinfunction="IOVDD" pintype="power_in"/>
+      <node ref="U1" pin="33" pinfunction="IOVDD" pintype="power_in"/>
+      <node ref="U1" pin="42" pinfunction="IOVDD" pintype="power_in"/>
+      <node ref="U1" pin="43" pinfunction="ADC_AVDD" pintype="power_in"/>
+      <node ref="U1" pin="44" pinfunction="VREG_IN" pintype="power_in"/>
+      <node ref="U1" pin="48" pinfunction="USB_VDD" pintype="power_in"/>
+      <node ref="U1" pin="49" pinfunction="IOVDD" pintype="power_in"/>
+      <node ref="U201" pin="2" pinfunction="VO" pintype="power_out"/>
+    </net>
+    <net code="3" name="+5V">
+      <node ref="J1402" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J1901" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J2001" pin="8" pinfunction="Pin_8" pintype="passive"/>
+      <node ref="JP601" pin="3" pinfunction="B" pintype="passive"/>
+      <node ref="Q101" pin="3" pintype="passive"/>
+      <node ref="Q201" pin="3" pintype="passive"/>
+      <node ref="Q201" pin="4" pintype="passive"/>
+      <node ref="TP101" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="4" name="+BATT">
+      <node ref="C1501" pin="1" pintype="passive"/>
+      <node ref="D1601" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="F101" pin="1" pintype="passive"/>
+      <node ref="IC1501" pin="1" pinfunction="VM" pintype="passive"/>
+      <node ref="J101" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J1801" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J2001" pin="10" pinfunction="Pin_10" pintype="passive"/>
+      <node ref="JP601" pin="1" pinfunction="A" pintype="passive"/>
+      <node ref="R702" pin="2" pintype="passive"/>
+    </net>
+    <net code="5" name="/5V_FB">
+      <node ref="C104" pin="1" pintype="passive"/>
+      <node ref="C105" pin="1" pintype="passive"/>
+      <node ref="L101" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="Q101" pin="2" pintype="passive"/>
+      <node ref="R102" pin="2" pintype="passive"/>
+    </net>
+    <net code="6" name="/AP62200_BST">
+      <node ref="C103" pin="2" pintype="passive"/>
+      <node ref="IC101" pin="2" pinfunction="SW" pintype="passive"/>
+      <node ref="L101" pin="2" pinfunction="2" pintype="passive"/>
+    </net>
+    <net code="7" name="/ARM+">
+      <node ref="F401" pin="1" pintype="passive"/>
+      <node ref="F411" pin="1" pintype="passive"/>
+      <node ref="J1801" pin="2" pinfunction="Pin_2" pintype="passive"/>
+    </net>
+    <net code="8" name="/BATT_MEASURE">
+      <node ref="R701" pin="2" pintype="passive"/>
+      <node ref="R702" pin="1" pintype="passive"/>
+      <node ref="U1" pin="38" pinfunction="GPIO26_ADC0" pintype="bidirectional"/>
+    </net>
+    <net code="9" name="/BATT_POST_FUSE">
+      <node ref="C101" pin="2" pintype="passive"/>
+      <node ref="C102" pin="2" pintype="passive"/>
+      <node ref="F101" pin="2" pintype="passive"/>
+      <node ref="IC101" pin="3" pinfunction="VIN" pintype="passive"/>
+      <node ref="R101" pin="2" pintype="passive"/>
+    </net>
+    <net code="10" name="/BUZZER">
+      <node ref="J2001" pin="5" pinfunction="Pin_5" pintype="passive"/>
+      <node ref="LS2101" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="36" pinfunction="GPIO24" pintype="bidirectional"/>
+    </net>
+    <net code="11" name="/DEBUG_SWCLK">
+      <node ref="J1401" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="U1" pin="24" pinfunction="SWCLK" pintype="output"/>
+    </net>
+    <net code="12" name="/DEBUG_SWD">
+      <node ref="J1401" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U1" pin="25" pinfunction="SWD" pintype="bidirectional"/>
+    </net>
+    <net code="13" name="/Enable">
+      <node ref="IC101" pin="5" pinfunction="EN" pintype="passive"/>
+      <node ref="IC1501" pin="8" pinfunction="NSLEEP" pintype="passive"/>
+      <node ref="S101" pin="5" pinfunction="5" pintype="passive"/>
+    </net>
+    <net code="14" name="/FLASH_CS">
+      <node ref="IC801" pin="1" pinfunction="~{CS}" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="GPIO1" pintype="bidirectional"/>
+    </net>
+    <net code="15" name="/FLASH_MISO">
+      <node ref="IC801" pin="2" pinfunction="DO_(IO1)" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="GPIO0" pintype="bidirectional"/>
+    </net>
+    <net code="16" name="/FLASH_MOSI">
+      <node ref="IC801" pin="5" pinfunction="DI_(IO0)" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="GPIO3" pintype="bidirectional"/>
+    </net>
+    <net code="17" name="/FLASH_SCK">
+      <node ref="IC801" pin="6" pinfunction="CLK" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="GPIO2" pintype="bidirectional"/>
+    </net>
+    <net code="18" name="/I2C0_SCL">
+      <node ref="IC1001" pin="A3" pinfunction="SCK" pintype="passive"/>
+      <node ref="IC1201" pin="2" pinfunction="SCK" pintype="passive"/>
+      <node ref="IC1301" pin="13" pinfunction="SCX" pintype="passive"/>
+      <node ref="R1202" pin="1" pintype="passive"/>
+      <node ref="TP1202" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="GPIO13" pintype="bidirectional"/>
+    </net>
+    <net code="19" name="/I2C0_SDA">
+      <node ref="IC1001" pin="B4" pinfunction="SDI" pintype="passive"/>
+      <node ref="IC1201" pin="4" pinfunction="SDI" pintype="passive"/>
+      <node ref="IC1301" pin="14" pinfunction="SDX" pintype="passive"/>
+      <node ref="R1201" pin="1" pintype="passive"/>
+      <node ref="TP1201" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="15" pinfunction="GPIO12" pintype="bidirectional"/>
+    </net>
+    <net code="20" name="/I2C1_SCL">
+      <node ref="J2001" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="GPIO7" pintype="bidirectional"/>
+    </net>
+    <net code="21" name="/I2C1_SDA">
+      <node ref="J2001" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="GPIO6" pintype="bidirectional"/>
+    </net>
+    <net code="22" name="/MOTOR+">
+      <node ref="IC1501" pin="2" pinfunction="OUT1" pintype="passive"/>
+      <node ref="J1501" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="R712" pin="2" pintype="passive"/>
+    </net>
+    <net code="23" name="/MOTOR-">
+      <node ref="IC1501" pin="3" pinfunction="OUT2" pintype="passive"/>
+      <node ref="J1501" pin="1" pinfunction="Pin_1" pintype="passive"/>
+    </net>
+    <net code="24" name="/MOTOR_1">
+      <node ref="IC1501" pin="6" pinfunction="IN1/PH" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="GPIO14" pintype="bidirectional"/>
+    </net>
+    <net code="25" name="/MOTOR_2">
+      <node ref="IC1501" pin="5" pinfunction="IN2/EN" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="GPIO15" pintype="bidirectional"/>
+    </net>
+    <net code="26" name="/MOTOR_MEASURE">
+      <node ref="R711" pin="2" pintype="passive"/>
+      <node ref="R712" pin="1" pintype="passive"/>
+      <node ref="U1" pin="41" pinfunction="GPIO29_ADC3" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="/PYRO1">
+      <node ref="Q401" pin="4" pinfunction="G" pintype="passive"/>
+      <node ref="R401" pin="2" pintype="passive"/>
+      <node ref="U1" pin="29" pinfunction="GPIO18" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="/PYRO1_MEASURE">
+      <node ref="R402" pin="2" pintype="passive"/>
+      <node ref="R403" pin="1" pintype="passive"/>
+      <node ref="U1" pin="39" pinfunction="GPIO27_ADC1" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="/PYRO2">
+      <node ref="Q411" pin="4" pinfunction="G" pintype="passive"/>
+      <node ref="R411" pin="2" pintype="passive"/>
+      <node ref="U1" pin="35" pinfunction="GPIO23" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="/PYRO2_MEASURE">
+      <node ref="R412" pin="2" pintype="passive"/>
+      <node ref="R413" pin="1" pintype="passive"/>
+      <node ref="U1" pin="40" pinfunction="GPIO28_ADC2" pintype="bidirectional"/>
+    </net>
+    <net code="31" name="/QSPI_SCLK">
+      <node ref="IC901" pin="6" pinfunction="CLK" pintype="passive"/>
+      <node ref="U1" pin="52" pinfunction="QSPI_SCLK" pintype="output"/>
+    </net>
+    <net code="32" name="/QSPI_SD0">
+      <node ref="IC901" pin="5" pinfunction="DI_(IO0)" pintype="passive"/>
+      <node ref="U1" pin="53" pinfunction="QSPI_SD0" pintype="bidirectional"/>
+    </net>
+    <net code="33" name="/QSPI_SD1">
+      <node ref="IC901" pin="2" pinfunction="DO_(IO1)" pintype="passive"/>
+      <node ref="U1" pin="55" pinfunction="QSPI_SD1" pintype="bidirectional"/>
+    </net>
+    <net code="34" name="/QSPI_SD2">
+      <node ref="IC901" pin="3" pinfunction="~{WP_(IO2})" pintype="passive"/>
+      <node ref="U1" pin="54" pinfunction="QSPI_SD2" pintype="bidirectional"/>
+    </net>
+    <net code="35" name="/QSPI_SD3">
+      <node ref="IC901" pin="7" pinfunction="~{HOLD_OR_}RESET_(IO3)" pintype="passive"/>
+      <node ref="U1" pin="51" pinfunction="QSPI_SD3" pintype="bidirectional"/>
+    </net>
+    <net code="36" name="/QSPI_SS">
+      <node ref="IC901" pin="1" pinfunction="~{CS}" pintype="passive"/>
+      <node ref="R901" pin="2" pintype="passive"/>
+      <node ref="R902" pin="2" pintype="passive"/>
+      <node ref="U1" pin="56" pinfunction="QSPI_SS" pintype="bidirectional"/>
+    </net>
+    <net code="37" name="/RESET">
+      <node ref="U1" pin="26" pinfunction="RUN" pintype="input"/>
+    </net>
+    <net code="38" name="/SD_CS">
+      <node ref="J1101" pin="2" pinfunction="CD/DAT3" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="GPIO9" pintype="bidirectional"/>
+    </net>
+    <net code="39" name="/SD_MISO">
+      <node ref="J1101" pin="7" pinfunction="DAT0" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="GPIO8" pintype="bidirectional"/>
+    </net>
+    <net code="40" name="/SD_MOSI">
+      <node ref="J1101" pin="3" pinfunction="CMD" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="GPIO11" pintype="bidirectional"/>
+    </net>
+    <net code="41" name="/SD_SCK">
+      <node ref="J1101" pin="5" pinfunction="CLK" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="GPIO10" pintype="bidirectional"/>
+    </net>
+    <net code="42" name="/SERVO1">
+      <node ref="M601" pin="1" pinfunction="PWM" pintype="passive"/>
+      <node ref="U1" pin="30" pinfunction="GPIO19" pintype="bidirectional"/>
+    </net>
+    <net code="43" name="/SERVO2">
+      <node ref="M602" pin="1" pinfunction="PWM" pintype="passive"/>
+      <node ref="U1" pin="31" pinfunction="GPIO20" pintype="bidirectional"/>
+    </net>
+    <net code="44" name="/SERVO3">
+      <node ref="M603" pin="1" pinfunction="PWM" pintype="passive"/>
+      <node ref="U1" pin="32" pinfunction="GPIO21" pintype="bidirectional"/>
+    </net>
+    <net code="45" name="/SERVO4">
+      <node ref="M604" pin="1" pinfunction="PWM" pintype="passive"/>
+      <node ref="U1" pin="34" pinfunction="GPIO22" pintype="bidirectional"/>
+    </net>
+    <net code="46" name="/SERVO_PW">
+      <node ref="JP601" pin="2" pinfunction="C" pintype="input"/>
+      <node ref="M601" pin="2" pinfunction="+" pintype="passive"/>
+      <node ref="M602" pin="2" pinfunction="+" pintype="passive"/>
+      <node ref="M603" pin="2" pinfunction="+" pintype="passive"/>
+      <node ref="M604" pin="2" pinfunction="+" pintype="passive"/>
+    </net>
+    <net code="47" name="/UART0_RX">
+      <node ref="J1401" pin="5" pinfunction="Pin_5" pintype="passive"/>
+      <node ref="J2001" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="U1" pin="28" pinfunction="GPIO17" pintype="bidirectional"/>
+    </net>
+    <net code="48" name="/UART0_TX">
+      <node ref="J1401" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="J2001" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U1" pin="27" pinfunction="GPIO16" pintype="bidirectional"/>
+    </net>
+    <net code="49" name="/UART1_RX">
+      <node ref="J1402" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="GPIO5" pintype="bidirectional"/>
+    </net>
+    <net code="50" name="/UART1_TX">
+      <node ref="J1402" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="GPIO4" pintype="bidirectional"/>
+    </net>
+    <net code="51" name="/USB_D+">
+      <node ref="IC301" pin="4" pinfunction="CH_3" pintype="passive"/>
+      <node ref="J301" pin="3" pinfunction="D+" pintype="bidirectional"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="52" name="/USB_D-">
+      <node ref="IC301" pin="6" pinfunction="CH_4" pintype="passive"/>
+      <node ref="J301" pin="2" pinfunction="D-" pintype="bidirectional"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="53" name="/WS2812_DIN">
+      <node ref="D501" pin="2" pinfunction="DIN" pintype="input"/>
+      <node ref="U1" pin="37" pinfunction="GPIO25" pintype="bidirectional"/>
+    </net>
+    <net code="54" name="/WS2812_DOUT">
+      <node ref="D501" pin="1" pinfunction="DOUT" pintype="output"/>
+      <node ref="J2001" pin="6" pinfunction="Pin_6" pintype="passive"/>
+    </net>
+    <net code="55" name="/XIN">
+      <node ref="C1701" pin="1" pintype="passive"/>
+      <node ref="U1" pin="20" pinfunction="XIN" pintype="input"/>
+      <node ref="Y1701" pin="1" pinfunction="CRYSTAL_1" pintype="passive"/>
+    </net>
+    <net code="56" name="/XOUT">
+      <node ref="R1701" pin="2" pintype="passive"/>
+      <node ref="U1" pin="21" pinfunction="XOUT" pintype="passive"/>
+    </net>
+    <net code="57" name="GND">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C1001" pin="2" pintype="passive"/>
+      <node ref="C1002" pin="2" pintype="passive"/>
+      <node ref="C101" pin="1" pintype="passive"/>
+      <node ref="C102" pin="1" pintype="passive"/>
+      <node ref="C104" pin="2" pintype="passive"/>
+      <node ref="C105" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C1101" pin="1" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C1201" pin="2" pintype="passive"/>
+      <node ref="C1202" pin="2" pintype="passive"/>
+      <node ref="C1301" pin="2" pintype="passive"/>
+      <node ref="C1302" pin="2" pintype="passive"/>
+      <node ref="C1501" pin="2" pintype="passive"/>
+      <node ref="C1701" pin="2" pintype="passive"/>
+      <node ref="C1702" pin="1" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C201" pin="2" pintype="passive"/>
+      <node ref="C202" pin="1" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C501" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C801" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="C901" pin="2" pintype="passive"/>
+      <node ref="D501" pin="6" pinfunction="VSS" pintype="power_in"/>
+      <node ref="IC1001" pin="A5" pinfunction="CSB" pintype="passive"/>
+      <node ref="IC1001" pin="C1" pinfunction="SDO" pintype="passive"/>
+      <node ref="IC1001" pin="C5" pinfunction="GND_1" pintype="passive"/>
+      <node ref="IC1001" pin="E1" pinfunction="GND_2" pintype="passive"/>
+      <node ref="IC1001" pin="E3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="IC101" pin="1" pinfunction="GND" pintype="passive"/>
+      <node ref="IC1201" pin="3" pinfunction="VSS_1" pintype="passive"/>
+      <node ref="IC1201" pin="5" pinfunction="SDO" pintype="passive"/>
+      <node ref="IC1201" pin="8" pinfunction="VSS_2" pintype="passive"/>
+      <node ref="IC1201" pin="9" pinfunction="VSS_3" pintype="passive"/>
+      <node ref="IC1301" pin="1" pinfunction="SDO" pintype="passive"/>
+      <node ref="IC1301" pin="6" pinfunction="GNDIO" pintype="power_in"/>
+      <node ref="IC1301" pin="7" pinfunction="GND" pintype="power_in"/>
+      <node ref="IC1501" pin="4" pinfunction="GND" pintype="passive"/>
+      <node ref="IC1501" pin="7" pinfunction="MODE" pintype="passive"/>
+      <node ref="IC1501" pin="9" pinfunction="EP" pintype="passive"/>
+      <node ref="IC301" pin="2" pinfunction="GND" pintype="passive"/>
+      <node ref="IC801" pin="4" pinfunction="GND" pintype="passive"/>
+      <node ref="IC801" pin="9" pinfunction="EP" pintype="passive"/>
+      <node ref="IC901" pin="4" pinfunction="GND" pintype="passive"/>
+      <node ref="IC901" pin="9" pinfunction="EP" pintype="passive"/>
+      <node ref="J101" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J1101" pin="6" pinfunction="VSS" pintype="passive"/>
+      <node ref="J1401" pin="6" pinfunction="Pin_6" pintype="passive"/>
+      <node ref="J1402" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="J1901" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J2001" pin="9" pinfunction="Pin_9" pintype="passive"/>
+      <node ref="J301" pin="5" pinfunction="GND" pintype="power_out"/>
+      <node ref="J301" pin="6" pinfunction="Shield" pintype="passive"/>
+      <node ref="J901" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="LS2101" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="M601" pin="3" pinfunction="-" pintype="passive"/>
+      <node ref="M602" pin="3" pinfunction="-" pintype="passive"/>
+      <node ref="M603" pin="3" pinfunction="-" pintype="passive"/>
+      <node ref="M604" pin="3" pinfunction="-" pintype="passive"/>
+      <node ref="Q101" pin="1" pintype="passive"/>
+      <node ref="Q401" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="Q401" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q401" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="Q411" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="Q411" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q411" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="R103" pin="1" pintype="passive"/>
+      <node ref="R1601" pin="2" pintype="passive"/>
+      <node ref="R1611" pin="2" pintype="passive"/>
+      <node ref="R201" pin="1" pintype="passive"/>
+      <node ref="R401" pin="1" pintype="passive"/>
+      <node ref="R402" pin="1" pintype="passive"/>
+      <node ref="R411" pin="1" pintype="passive"/>
+      <node ref="R412" pin="1" pintype="passive"/>
+      <node ref="R701" pin="1" pintype="passive"/>
+      <node ref="R711" pin="1" pintype="passive"/>
+      <node ref="S101" pin="3" pinfunction="3" pintype="passive"/>
+      <node ref="S101" pin="6" pinfunction="6" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="TESTEN" pintype="passive"/>
+      <node ref="U1" pin="57" pinfunction="GND" pintype="power_in"/>
+      <node ref="U201" pin="1" pinfunction="GND" pintype="power_in"/>
+      <node ref="Y1701" pin="2" pinfunction="GND_1" pintype="passive"/>
+      <node ref="Y1701" pin="4" pinfunction="GND_2" pintype="passive"/>
+    </net>
+    <net code="58" name="Net-(D111-K)">
+      <node ref="D111" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="R1611" pin="1" pintype="passive"/>
+    </net>
+    <net code="59" name="Net-(D1601-K)">
+      <node ref="D1601" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="R1601" pin="1" pintype="passive"/>
+    </net>
+    <net code="60" name="Net-(IC101-BST)">
+      <node ref="C103" pin="1" pintype="passive"/>
+      <node ref="IC101" pin="6" pinfunction="BST" pintype="passive"/>
+    </net>
+    <net code="61" name="Net-(IC101-FB)">
+      <node ref="IC101" pin="4" pinfunction="FB" pintype="passive"/>
+      <node ref="R102" pin="1" pintype="passive"/>
+      <node ref="R103" pin="2" pintype="passive"/>
+    </net>
+    <net code="62" name="Net-(J401-Pin_1)">
+      <node ref="J401" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="Q401" pin="5" pinfunction="D_1" pintype="passive"/>
+      <node ref="Q401" pin="6" pinfunction="D_2" pintype="passive"/>
+      <node ref="Q401" pin="7" pinfunction="D_3" pintype="passive"/>
+      <node ref="Q401" pin="8" pinfunction="D_4" pintype="passive"/>
+      <node ref="Q401" pin="9" pinfunction="EP" pintype="passive"/>
+      <node ref="R403" pin="2" pintype="passive"/>
+    </net>
+    <net code="63" name="Net-(J401-Pin_2)">
+      <node ref="F401" pin="2" pintype="passive"/>
+      <node ref="J401" pin="2" pinfunction="Pin_2" pintype="passive"/>
+    </net>
+    <net code="64" name="Net-(J411-Pin_1)">
+      <node ref="F411" pin="2" pintype="passive"/>
+      <node ref="J411" pin="1" pinfunction="Pin_1" pintype="passive"/>
+    </net>
+    <net code="65" name="Net-(J411-Pin_2)">
+      <node ref="J411" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="Q411" pin="5" pinfunction="D_1" pintype="passive"/>
+      <node ref="Q411" pin="6" pinfunction="D_2" pintype="passive"/>
+      <node ref="Q411" pin="7" pinfunction="D_3" pintype="passive"/>
+      <node ref="Q411" pin="8" pinfunction="D_4" pintype="passive"/>
+      <node ref="Q411" pin="9" pinfunction="EP" pintype="passive"/>
+      <node ref="R413" pin="2" pintype="passive"/>
+    </net>
+    <net code="66" name="Net-(J901-Pin_2)">
+      <node ref="J901" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="R901" pin="1" pintype="passive"/>
+    </net>
+    <net code="67" name="Net-(R101-Pad1)">
+      <node ref="R101" pin="1" pintype="passive"/>
+      <node ref="S101" pin="4" pinfunction="4" pintype="passive"/>
+    </net>
+    <net code="68" name="Net-(U1-USB_DM)">
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="U1" pin="46" pinfunction="USB_DM" pintype="bidirectional"/>
+    </net>
+    <net code="69" name="Net-(U1-USB_DP)">
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="U1" pin="47" pinfunction="USB_DP" pintype="bidirectional"/>
+    </net>
+    <net code="70" name="Net-(U201-VI)">
+      <node ref="C201" pin="1" pintype="passive"/>
+      <node ref="D201" pin="1" pintype="passive"/>
+      <node ref="U201" pin="3" pinfunction="VI" pintype="power_in"/>
+    </net>
+    <net code="71" name="Net-(Y1701-CRYSTAL_2)">
+      <node ref="C1702" pin="2" pintype="passive"/>
+      <node ref="R1701" pin="1" pintype="passive"/>
+      <node ref="Y1701" pin="3" pinfunction="CRYSTAL_2" pintype="passive"/>
+    </net>
+    <net code="72" name="VBUS">
+      <node ref="D201" pin="2" pintype="passive"/>
+      <node ref="IC301" pin="5" pinfunction="VDD" pintype="passive"/>
+      <node ref="J1401" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J301" pin="1" pinfunction="VBUS" pintype="power_out"/>
+      <node ref="Q201" pin="1" pintype="passive"/>
+      <node ref="Q201" pin="2" pintype="passive"/>
+      <node ref="R201" pin="2" pintype="passive"/>
+      <node ref="TP301" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="73" name="unconnected-(D501-NC-Pad4)">
+      <node ref="D501" pin="4" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(IC301-CH_1-Pad1)">
+      <node ref="IC301" pin="1" pinfunction="CH_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(IC301-CH_2-Pad3)">
+      <node ref="IC301" pin="3" pinfunction="CH_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(IC301-EP-Pad7)">
+      <node ref="IC301" pin="7" pinfunction="EP" pintype="passive+no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(IC801-~{HOLD_OR_}RESET_(IO3)-Pad7)">
+      <node ref="IC801" pin="7" pinfunction="~{HOLD_OR_}RESET_(IO3)" pintype="passive+no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(IC801-~{WP_(IO2})-Pad3)">
+      <node ref="IC801" pin="3" pinfunction="~{WP_(IO2})" pintype="passive+no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(IC1001-DRY-PadD4)">
+      <node ref="IC1001" pin="D4" pinfunction="DRY" pintype="passive+no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(IC1001-INT-PadD2)">
+      <node ref="IC1001" pin="D2" pinfunction="INT" pintype="passive+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(IC1201-INT-Pad7)">
+      <node ref="IC1201" pin="7" pinfunction="INT" pintype="passive+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(IC1301-ASCX-Pad3)">
+      <node ref="IC1301" pin="3" pinfunction="ASCX" pintype="passive+no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(IC1301-ASDX-Pad2)">
+      <node ref="IC1301" pin="2" pinfunction="ASDX" pintype="passive+no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(IC1301-INT1-Pad4)">
+      <node ref="IC1301" pin="4" pinfunction="INT1" pintype="input+no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(IC1301-INT2-Pad9)">
+      <node ref="IC1301" pin="9" pinfunction="INT2" pintype="input+no_connect"/>
+    </net>
+    <net code="86" name="unconnected-(IC1301-OSCB-Pad10)">
+      <node ref="IC1301" pin="10" pinfunction="OSCB" pintype="passive+no_connect"/>
+    </net>
+    <net code="87" name="unconnected-(IC1301-OSCDO-Pad11)">
+      <node ref="IC1301" pin="11" pinfunction="OSCDO" pintype="passive+no_connect"/>
+    </net>
+    <net code="88" name="unconnected-(J301-ID-Pad4)">
+      <node ref="J301" pin="4" pinfunction="ID" pintype="passive+no_connect"/>
+    </net>
+    <net code="89" name="unconnected-(J1101-DAT1-Pad8)">
+      <node ref="J1101" pin="8" pinfunction="DAT1" pintype="passive+no_connect"/>
+    </net>
+    <net code="90" name="unconnected-(J1101-DAT2-Pad1)">
+      <node ref="J1101" pin="1" pinfunction="DAT2" pintype="passive+no_connect"/>
+    </net>
+    <net code="91" name="unconnected-(S101-Pad1)">
+      <node ref="S101" pin="1" pinfunction="1" pintype="passive+no_connect"/>
+    </net>
+    <net code="92" name="unconnected-(S101-Pad2)">
+      <node ref="S101" pin="2" pinfunction="2" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>
